@@ -1,4 +1,4 @@
-# Dev Web - Groupe 7 - Projet [nom_projet]
+# Dev Web - Groupe 7 - Projet Achat en ligne
 
 ## Membres du groupe
 
