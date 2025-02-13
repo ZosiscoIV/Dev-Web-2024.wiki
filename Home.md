@@ -20,7 +20,7 @@ Example de ce que on veut faire:
 
 ## Technologies choisies
 
-* Backend : Node.js, Sql
+* Backend : Node.js, mysql
 * Frontend : Angular 
 * ... 
 
