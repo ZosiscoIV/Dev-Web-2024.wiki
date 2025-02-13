@@ -14,6 +14,10 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
 
+Example de ce que on veut faire:
+
+![Capture](https://github.com/user-attachments/assets/5302eda2-d14d-4794-a721-5f111e4d21f5)
+
 ## Technologies choisies
 
 * Backend : 
