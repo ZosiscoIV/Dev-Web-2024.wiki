@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[BONTEMS Antoine] | [ZosiscoIV] | [Lien US] | [Lien US] 
-[SCHOONYANS Ann-Lore] | [Ann-Lore] | [Lien US] | [Lien US] 
-[GIRBOUX Thomas] | [TheReturnedABought] | [Lien US] | [Lien US] 
-[CAHUZAC Theo] | [Theo-Cahuzac] | [Lien US] | [Lien US] 
+BONTEMS Antoine | ZosiscoIV | [Lien US] | [Lien US] 
+SCHOONYANS Ann-Lore | Ann-Lore | [Lien US] | [Lien US] 
+GIRBOUX Thomas | TheReturnedABought | [Lien US] | [Lien US] 
+CAHUZAC Theo | Theo-Cahuzac | [Lien US] | [Lien US] 
 
 
 ## Description du projet
