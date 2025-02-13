@@ -20,8 +20,8 @@ Example de ce que on veut faire:
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Apache, Sql
+* Frontend : Angular 
 * ... 
 
 ## Site du projet
