@@ -8,6 +8,7 @@ BONTEMS Antoine | ZosiscoIV | [Lien US] | [Lien US]
 SCHOONYANS Ann-Lore | Ann-Lore | [Lien US] | [Lien US] 
 GIRBOUX Thomas | TheReturnedABought | [Lien US] | [Lien US] 
 CAHUZAC Theo | Theo-Cahuzac | [Lien US] | [Lien US] 
+Wu Jiale | Panda | [Lien US] | [Lien US] 
 
 
 ## Description du projet
