@@ -19,9 +19,8 @@
 
 * Update du stock : Permet d'afficher les différents produits présents dans le stock, gérer le stock
 * Gestion du panier : Permet à l'utilisateur de rechercher, ajouter à ses favoris, ajouter à son panier, voir son panier
-* Gestion de la pesée : Permet à l'utilisateur de choisir son produit, calculer son poids, obtenir son prix, imprimer le tiquet
 * Gestion des comptes : Créer, connecter et gérer un compte utilisateur
-
+* Contacter le service client : Envoyer des messages, recevoir les réponses, clôturer le chat
 
 
 # 3. User Stories
