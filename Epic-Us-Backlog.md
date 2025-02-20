@@ -86,9 +86,10 @@ Tâches techniques :
 * Mettre à jour dynamiquement l’interface utilisateur du panier.
 * Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
 
-###EPIC : Gestion des produits : 
+### EPIC : Gestion des produits : 
 
-### US01 : Rechercher un produits par son nom dans le but de gagner du temps 
+**US01 : Rechercher un produits par son nom dans le but de gagner du temps**
+ 
 En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
 <br>Valeur pour le client : recherche rapide des produits.
 <br>Description :
@@ -111,22 +112,22 @@ Tâches techniques :
 * Backend : 
 - Retourner les produits correspondant à la recherche
 
-### US02 : Avoir les différentes catégories de produits
+**US02 : Avoir les différentes catégories de produits**
 En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
 * un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique.
 
-### US03 : Trier les produits
+**US03 : Trier les produits**
 En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
 * un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinisialiser le filtrage.
 
-### US04 : ajouter le produit au panier
+**US04 : ajouter le produit au panier**
 En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
 <br>Description :
 * un bouton sur le produit qui l'ajoutera au panier
 
-### US05 : ajouter le produit aux favoris
+**US05 : ajouter le produit aux favoris**
 En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le but d'acceder plus facilement au produit dans le futur.
 <br>Description :
 * un bouton qui ajoute le produit à la liste des favoris
