@@ -19,8 +19,9 @@
 
 * Update du stock : Permet d'afficher les différents produits présents dans le stock, gérer le stock
 * Gestion du panier : Permet à l'utilisateur de rechercher, ajouter à ses favoris, ajouter à son panier, voir son panier
+* Gestion des produits : Tout ce qui touche aux produits, de la recherche et le triage à l'ajout au panier et/ou aux favoris. 
 * Gestion des comptes : Créer, connecter et gérer un compte utilisateur
-* Contacter le service client : Envoyer des messages, recevoir les réponses, clôturer le chat
+
 
 
 # 3. User Stories
@@ -85,25 +86,51 @@ Tâches techniques :
 * Mettre à jour dynamiquement l’interface utilisateur du panier.
 * Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
 
-### US-004- Gestion de la pesée
-En tant que client, je souhaite peser mes produits en vrac afin de connaître leur prix total.
-<br>Valeur pour le client : Calcul rapide et précis du prix de ses produits.
+### En construction Théo {
+
+### US-004- Gestion des produits (epic) : Rechercher un produits par son nom dans le but de gagner du temps (US) 
+En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
+<br>Valeur pour le client : recherche rapide des produits.
 <br>Description :
-* Permettre de sélectionner un produit en vrac dans la liste.
-* Afficher un champ permettant d’entrer le poids.
-* Calculer dynamiquement le prix en fonction du poids saisi.
+* Lorsque l'utilisateur navigue sur notre site d'e-commerce il peut-être vite submerger d'information, une barre de recherche permet de cibler le/les  * articles que l'utilisateur est susceptible de vouloir pour lui faire gagner du temps et rendre sa navigation dans le site plus simple et user-friendly.
+* La recherche est disponible via une barre de recherche disponible en permanence dans l'en-tête donc accessible depuis "n'importe quelle page"
+* Lorsque l'utilisateur tape un nom de produits, les produits correspondant s'affichent sur la page 
+*
 <br>
 
 Critères d’acceptation :
-* Le prix est calculé et affiché dès que le poids est saisi.
-* Afficher un message d'erreur si le poids est invalide (exemple : négatif ou non numérique).
-* L’impression du ticket fonctionne uniquement si le poids est valide.
+* Chaque produits doit pouvoir être retrouver à partir de son nom
+* Afficher un message d'erreur si le nom ne correspond à aucun produits
+* La liste est composé du nom du produit, de son prix
 <br>
 
 Tâches techniques :
-* Intégrer un formulaire avec un champ "Poids".
-* Développer une fonction de calcul du prix.
-* Ajouter un bouton "Imprimer ticket" pour générer une facture.
+*Frontend : 
+- Ajouter une barre de recherche
+- Afficher les produits filtré dans une liste
+* Backend : 
+- Retourner les produits correspondant à la recherche
+
+### US : Trier les produits par catégories
+En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui m'"intéresse"
+<br>Valeur pour le client : 
+<br>Description :
+* un bouton avece un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique.
+*
+<br>
+
+Critères d’acceptation :
+* Un menu déroulant avec la liste des catégories (chacun clickable pour "aller" dans cette catégorie.
+* un bouton pour réinisialisé le tri
+<br>
+
+Tâches techniques :
+* e
+}
+### Fin de la zone "En construction" Théo
+ 
+
+
 
 ### US-005 - Gestion des comptes
 En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
