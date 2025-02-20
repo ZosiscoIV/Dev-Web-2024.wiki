@@ -8,7 +8,7 @@ BONTEMS Antoine | ZosiscoIV | Gestion du panier | [Lien US] | [Lien US]
 SCHOONYANS Ann-Lore | Ann-Lore | Gestion du stock | [Lien US] | [Lien US] 
 GIRBOUX Thomas | TheReturnedABought | Contacter le Service Client | [Lien US] | [Lien US] 
 CAHUZAC Theo | Theo-Cahuzac | Recherche de Produits | [Lien US] | [Lien US] 
-Wu Jiale | Panda05782 | Touriste | [Lien US] | [Lien US] 
+WU Jiale | Panda05782 | Touriste | [Lien US] | [Lien US] 
 
 
 ## Description du projet
