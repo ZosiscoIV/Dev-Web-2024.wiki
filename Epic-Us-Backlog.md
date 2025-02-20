@@ -115,22 +115,22 @@ Tâches techniques :
 **US02 : Avoir les différentes catégories de produits**
 En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
-* un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique.
+* un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique, Si l'utilisateur clique sur le bouton et choisit la catégorie légumes alors une liste de produits de la catégorie légume s'affichera.
 
 **US03 : Trier les produits**
 En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
-* un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinisialiser le filtrage.
+* un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinisialiser le filtrage. Un filtrage du type : plus petit que ...; plus grand que ...; entre ... et ...; etc.
 
 **US04 : ajouter le produit au panier**
 En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
 <br>Description :
-* un bouton sur le produit qui l'ajoutera au panier
+* un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
 
 **US05 : ajouter le produit aux favoris**
 En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le but d'acceder plus facilement au produit dans le futur.
 <br>Description :
-* un bouton qui ajoute le produit à la liste des favoris
+* un bouton qui ajoute le produit à la liste des favoris, l'utilisateur pourra ajouter le produit à la liste si il à un compte. Et la liste des favoris que l'on pourra acceder si l'on est connecté à un compte.
 
  
 
