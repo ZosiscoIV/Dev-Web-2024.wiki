@@ -2,13 +2,13 @@
 
 ## Membres du groupe
 
-Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
---- | ------------- | ---------- | -------------- 
-BONTEMS Antoine | ZosiscoIV | [Lien US] | [Lien US] 
-SCHOONYANS Ann-Lore | Ann-Lore | [Lien US] | [Lien US] 
-GIRBOUX Thomas | TheReturnedABought | [Lien US] | [Lien US] 
-CAHUZAC Theo | Theo-Cahuzac | [Lien US] | [Lien US] 
-Wu Jiale | Panda05782 | [Lien US] | [Lien US] 
+Nom | Pseudo Github | Epic | US personnelle décrite | US personelle implémentée 
+--- | ------------- | ------------------ | ---------- | -------------- 
+BONTEMS Antoine | Gestion du panier | ZosiscoIV | [Lien US] | [Lien US] 
+SCHOONYANS Ann-Lore | Gestion du stock | Ann-Lore | [Lien US] | [Lien US] 
+GIRBOUX Thomas | Contacter le Service Client | TheReturnedABought | [Lien US] | [Lien US] 
+CAHUZAC Theo | Recherche de Produits | Theo-Cahuzac | [Lien US] | [Lien US] 
+Wu Jiale | Panda05782 | Touriste | [Lien US] | [Lien US] 
 
 
 ## Description du projet
