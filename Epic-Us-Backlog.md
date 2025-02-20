@@ -116,6 +116,11 @@ L'utilisateur doit pouvoir changer la quantité d’un article déjà présent d
   - Le total général du panier est recalculé automatiquement.  
 - **Priorité :** Élevée  
 
+Tâches techniques :
+* Vérifier que la quantité ne puisse pas être modifiée si le produit n'est pas disponible en stock en assez grande quantité 
+* Empêcher la quantité de passer en négatif
+* Si la quantité atteint zéro, afficher un message de validation à l'utilisateur pour le retirer du panier ou le remettre à 1
+
 ---
 
 ### US-202 : Supprimer un article du panier  
