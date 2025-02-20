@@ -17,10 +17,16 @@
 
 # 2. EPICs
 
-* Update du stock : Permet d'afficher les différents produits présents dans le stock, gérer le stock
-* Gestion du panier : Permet à l'utilisateur de rechercher, ajouter à ses favoris, ajouter à son panier, voir son panier
-* Gestion des produits : Tout ce qui touche aux produits, de la recherche et le triage à l'ajout au panier et/ou aux favoris. 
-* Gestion des comptes : Créer, connecter et gérer un compte utilisateur
+* EPIC-001 - Gestion du stock : Permet d'afficher les différents produits présents dans le stock, gérer le stock
+* EPIC-002 - Gestion du panier : Permet à l'utilisateur de rechercher, ajouter à ses favoris, ajouter à son panier, voir son panier
+* EPIC-003 - Gestion des produits : Tout ce qui touche aux produits, de la recherche et le triage à l'ajout au panier et/ou aux favoris. 
+* EPIC-004 - Gestion des comptes : Créer, connecter et gérer un compte utilisateur
+
+---
+
+## EPIC-001 - Gestion du stock
+
+---
 
 ## EPIC-002 - Gestion du Panier d'Achat  
 
@@ -41,12 +47,20 @@ Les clients doivent pouvoir constituer et modifier facilement leur sélection de
 - Le panier affiche une liste détaillée des articles sélectionnés avec leurs quantités, prix unitaires et sous-totaux.  
 - Les modifications de quantités ou les suppressions d'articles sont reflétées instantanément dans le total de la commande.  
 
+---
 
+## EPIC-003 - Gestion des produits
+
+---
+
+## EPIC-004 - Gestion des comptes
+
+---
 
 
 # 3. User Stories
 
-### US-001- Lister le stock
+### US-101- Lister le stock
 En tant que gérant, je veux visualiser la liste des produits présents dans le stock afin de suivre son évolution. <br>
 Valeur pour le client : Cela permet une simplification du suivi du stock <br>
 Description : 
@@ -65,7 +79,9 @@ Taches techniques :
 * Intégrer une interface utilisateur pour afficher le stock
 * Ajouter une barre de recherche et les fonctionnalité de tri
 
-### US-002 – Update/delete des produits du stock
+---
+
+### US-102 – Update/delete des produits du stock
 En tant que gérant, je souhaite modifier la quantité en stock d’un produit afin de maintenir une mise à jour correcte du stock.
 <br>Valeur pour le client : Prévention des erreurs de stock.
 <br>Description :
@@ -86,29 +102,50 @@ Tâches techniques :
 * Ajouter un bouton "Ajouter nouveau produit" sur le haut du tableau
 * Mettre à jour l’API pour gérer les modifications du stock.
 
+---
 
-### US-003 - Gestion du panier
-En tant que client, je souhaite ajouter un produit à mon panier afin de préparer mon achat.
-<br>Valeur pour le client : Simplification de la gestion de ses achats.
-<br>Description :
-* Lorsqu’un produit est affiché, inclure un bouton "Ajouter au panier".
-* Mettre à jour dynamiquement la quantité du produit dans le panier.
-<br>
+### US-201 : Modifier la quantité d'un produit dans le panier  
+**En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
 
-Critères d’acceptation :
-* Cliquer sur le bouton "Ajouter au panier" augmente la quantité dans le panier.
-* Si le produit n’est pas encore dans le panier, il est ajouté avec une quantité de 1.
-* Une alerte s’affiche si la quantité en stock n’est pas suffisante.
-<br>
+- **Description :**  
+L'utilisateur doit pouvoir changer la quantité d’un article déjà présent dans le panier sans avoir à le supprimer puis le rajouter.  
+- **Critères d’acceptation :**  
+  - Chaque produit dans le panier affiche un champ de sélection ou un bouton pour modifier la quantité.  
+  - En augmentant ou diminuant la quantité, le sous-total du produit est recalculé dynamiquement.  
+  - Une validation empêche les quantités négatives ou supérieures au stock disponible.  
+  - Le total général du panier est recalculé automatiquement.  
+- **Priorité :** Élevée  
 
-Tâches techniques :
-* Créer une API pour gérer les ajouts au panier.
-* Mettre à jour dynamiquement l’interface utilisateur du panier.
-* Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
+---
 
-### EPIC : Gestion des produits : 
+### US-202 : Supprimer un article du panier  
+**En tant qu'utilisateur, je veux supprimer un article de mon panier si je ne souhaite plus l'acheter.**  
 
-**US01 : Rechercher un produits par son nom dans le but de gagner du temps**
+- **Description :**  
+L'utilisateur doit pouvoir retirer facilement un produit de son panier, en un clic.  
+- **Critères d’acceptation :**  
+  - Chaque article du panier dispose d'un bouton "Supprimer".  
+  - En cliquant sur ce bouton, l’article est retiré du panier instantanément.  
+  - Le total de la commande est recalculé dynamiquement.  
+  - Un message de confirmation ou une option “Annuler” est proposée immédiatement après la suppression.  
+- **Priorité :** Élevée  
+
+---
+
+### US-203 : Mise à jour automatique du total de la commande  
+**En tant qu'utilisateur, je veux voir le total de ma commande se mettre à jour automatiquement lorsque je modifie mon panier.**  
+
+- **Description :**  
+Le montant total du panier doit être recalculé dynamiquement en fonction des ajouts, modifications et suppressions d'articles.  
+- **Critères d’acceptation :**  
+  - Le total général (produits + taxes + frais de livraison) est affiché en permanence dans le panier.  
+  - Toute modification de la quantité ou suppression d’un article entraîne une mise à jour immédiate du total.  
+  - En cas de rupture de stock d’un article, un message d’alerte empêche l’ajout ou l’augmentation de la quantité.
+- **Priorité :** Moyenne
+
+---
+
+### US-301 : Rechercher un produits par son nom dans le but de gagner du temps
  
 En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
 <br>Valeur pour le client : recherche rapide des produits.
@@ -132,31 +169,37 @@ Tâches techniques :
 * Backend : 
 - Retourner les produits correspondant à la recherche
 
-**US02 : Avoir les différentes catégories de produits**
+---
+
+### US-302 : Avoir les différentes catégories de produits
 En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
 * un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique, Si l'utilisateur clique sur le bouton et choisit la catégorie légumes alors une liste de produits de la catégorie légume s'affichera.
 
-**US03 : Trier les produits**
+---
+
+### US-303 : Trier les produits
 En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de ne voir que des produits qui m'"intéresse"
 <br>Description :
 * un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinisialiser le filtrage. Un filtrage du type : plus petit que ...; plus grand que ...; entre ... et ...; etc.
 
-**US04 : ajouter le produit au panier**
+---
+
+### US-304 : ajouter le produit au panier
 En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
 <br>Description :
 * un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
 
-**US05 : ajouter le produit aux favoris**
+---
+
+### US-305 : ajouter le produit aux favoris
 En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le but d'acceder plus facilement au produit dans le futur.
 <br>Description :
 * un bouton qui ajoute le produit à la liste des favoris, l'utilisateur pourra ajouter le produit à la liste si il à un compte. Et la liste des favoris que l'on pourra acceder si l'on est connecté à un compte.
 
- 
+---
 
-
-
-### US-006 - Gestion des comptes
+## US-401 - Gestion des comptes
 En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
 <br>Valeur pour le client : Accès personnalisé et sauvegarde des préférences.
 <br>Description :
@@ -176,6 +219,38 @@ Tâches techniques :
 * Ajouter une interface utilisateur pour le formulaire d'inscription.
 * Configurer un service d'envoi d'email pour les confirmations.
 
+---
+
+### US-?0? - Gestion du panier
+En tant que client, je souhaite ajouter un produit à mon panier afin de préparer mon achat.
+<br>Valeur pour le client : Simplification de la gestion de ses achats.
+<br>Description :
+* Lorsqu’un produit est affiché, inclure un bouton "Ajouter au panier".
+* Mettre à jour dynamiquement la quantité du produit dans le panier.
+<br>
+
+Critères d’acceptation :
+* Cliquer sur le bouton "Ajouter au panier" augmente la quantité dans le panier.
+* Si le produit n’est pas encore dans le panier, il est ajouté avec une quantité de 1.
+* Une alerte s’affiche si la quantité en stock n’est pas suffisante.
+<br>
+
+Tâches techniques :
+* Créer une API pour gérer les ajouts au panier.
+* Mettre à jour dynamiquement l’interface utilisateur du panier.
+* Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
+
+
+
+
+
+
+--- 
+
+---
+
+---
+
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
 
@@ -191,48 +266,3 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
-
-
-
-
-
-
-
-### US-007 : Modifier la quantité d'un produit dans le panier  
-**En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
-
-- **Description :**  
-L'utilisateur doit pouvoir changer la quantité d’un article déjà présent dans le panier sans avoir à le supprimer puis le rajouter.  
-- **Critères d’acceptation :**  
-  - Chaque produit dans le panier affiche un champ de sélection ou un bouton pour modifier la quantité.  
-  - En augmentant ou diminuant la quantité, le sous-total du produit est recalculé dynamiquement.  
-  - Une validation empêche les quantités négatives ou supérieures au stock disponible.  
-  - Le total général du panier est recalculé automatiquement.  
-- **Priorité :** Élevée  
-
----
-
-### US-008 : Supprimer un article du panier  
-**En tant qu'utilisateur, je veux supprimer un article de mon panier si je ne souhaite plus l'acheter.**  
-
-- **Description :**  
-L'utilisateur doit pouvoir retirer facilement un produit de son panier, en un clic.  
-- **Critères d’acceptation :**  
-  - Chaque article du panier dispose d'un bouton "Supprimer".  
-  - En cliquant sur ce bouton, l’article est retiré du panier instantanément.  
-  - Le total de la commande est recalculé dynamiquement.  
-  - Un message de confirmation ou une option “Annuler” est proposée immédiatement après la suppression.  
-- **Priorité :** Élevée  
-
----
-
-### US-009 : Mise à jour automatique du total de la commande  
-**En tant qu'utilisateur, je veux voir le total de ma commande se mettre à jour automatiquement lorsque je modifie mon panier.**  
-
-- **Description :**  
-Le montant total du panier doit être recalculé dynamiquement en fonction des ajouts, modifications et suppressions d'articles.  
-- **Critères d’acceptation :**  
-  - Le total général (produits + taxes + frais de livraison) est affiché en permanence dans le panier.  
-  - Toute modification de la quantité ou suppression d’un article entraîne une mise à jour immédiate du total.  
-  - En cas de rupture de stock d’un article, un message d’alerte empêche l’ajout ou l’augmentation de la quantité.
-- **Priorité :** Moyenne
