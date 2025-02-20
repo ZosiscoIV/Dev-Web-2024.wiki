@@ -22,6 +22,26 @@
 * Gestion des produits : Tout ce qui touche aux produits, de la recherche et le triage à l'ajout au panier et/ou aux favoris. 
 * Gestion des comptes : Créer, connecter et gérer un compte utilisateur
 
+## EPIC-002 - Gestion du Panier d'Achat  
+
+### Description  
+Cette fonctionnalité permet aux utilisateurs de sélectionner et de gérer les produits qu'ils souhaitent acheter.  
+Elle inclut l'ajout, la modification, la suppression d'articles dans le panier, ainsi que le calcul dynamique du total de la commande.  
+
+### Problème à résoudre  
+Les clients doivent pouvoir constituer et modifier facilement leur sélection de produits avant de finaliser leur achat, assurant ainsi une expérience utilisateur fluide et intuitive.  
+
+### Objectifs  
+- Permettre aux utilisateurs d'ajouter des produits au panier depuis la page produit ou la liste de produits.  
+- Offrir la possibilité de modifier les quantités ou de supprimer des articles directement depuis le panier.  
+- Afficher en temps réel le montant total de la commande, incluant les taxes et les frais éventuels.  
+
+### Critères d’acceptation  
+- Un utilisateur peut ajouter un produit au panier en un clic depuis la page produit.  
+- Le panier affiche une liste détaillée des articles sélectionnés avec leurs quantités, prix unitaires et sous-totaux.  
+- Les modifications de quantités ou les suppressions d'articles sont reflétées instantanément dans le total de la commande.  
+
+
 
 
 # 3. User Stories
