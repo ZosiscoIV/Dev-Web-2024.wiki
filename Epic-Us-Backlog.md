@@ -156,7 +156,7 @@ En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le b
 
 
 
-### US-005 - Gestion des comptes
+### US-006 - Gestion des comptes
 En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
 <br>Valeur pour le client : Accès personnalisé et sauvegarde des préférences.
 <br>Description :
@@ -191,3 +191,48 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+
+
+
+
+
+
+### US-007 : Modifier la quantité d'un produit dans le panier  
+**En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
+
+- **Description :**  
+L'utilisateur doit pouvoir changer la quantité d’un article déjà présent dans le panier sans avoir à le supprimer puis le rajouter.  
+- **Critères d’acceptation :**  
+  - Chaque produit dans le panier affiche un champ de sélection ou un bouton pour modifier la quantité.  
+  - En augmentant ou diminuant la quantité, le sous-total du produit est recalculé dynamiquement.  
+  - Une validation empêche les quantités négatives ou supérieures au stock disponible.  
+  - Le total général du panier est recalculé automatiquement.  
+- **Priorité :** Élevée  
+
+---
+
+### US-008 : Supprimer un article du panier  
+**En tant qu'utilisateur, je veux supprimer un article de mon panier si je ne souhaite plus l'acheter.**  
+
+- **Description :**  
+L'utilisateur doit pouvoir retirer facilement un produit de son panier, en un clic.  
+- **Critères d’acceptation :**  
+  - Chaque article du panier dispose d'un bouton "Supprimer".  
+  - En cliquant sur ce bouton, l’article est retiré du panier instantanément.  
+  - Le total de la commande est recalculé dynamiquement.  
+  - Un message de confirmation ou une option “Annuler” est proposée immédiatement après la suppression.  
+- **Priorité :** Élevée  
+
+---
+
+### US-009 : Mise à jour automatique du total de la commande  
+**En tant qu'utilisateur, je veux voir le total de ma commande se mettre à jour automatiquement lorsque je modifie mon panier.**  
+
+- **Description :**  
+Le montant total du panier doit être recalculé dynamiquement en fonction des ajouts, modifications et suppressions d'articles.  
+- **Critères d’acceptation :**  
+  - Le total général (produits + taxes + frais de livraison) est affiché en permanence dans le panier.  
+  - Toute modification de la quantité ou suppression d’un article entraîne une mise à jour immédiate du total.  
+  - En cas de rupture de stock d’un article, un message d’alerte empêche l’ajout ou l’augmentation de la quantité.
+- **Priorité :** Moyenne
