@@ -175,18 +175,28 @@ Tâches techniques :
 - Retourner les produits correspondant à la recherche
 
 ---
-
 ### US-302 : Avoir les différentes catégories de produits
-En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui m'"intéresse"
-<br>Description :
-* un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique, Si l'utilisateur clique sur le bouton et choisit la catégorie légumes alors une liste de produits de la catégorie légume s'affichera.
+**En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui de la catégorie qui m'intéresse m'"intéresse"**
+
+- **Description :**  
+un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les articles appartenant à une catégorie spécifique, Si l'utilisateur clique sur le bouton et choisit la catégorie légumes alors une liste de produits de la catégorie légume s'affichera.
+- **Critères d’acceptation :**  
+  - Les différentes catégories doivent être  "cliquable" 
+  - Lorsqu'une catégorie est sélectionnée, la liste des produits affichés doit être mise à jour
+  - Le filtre doit rester actif tant que l'utilisateur ne le désactive pas (avec un bouton "réinitialiser"
+- **Priorité :** Moyenne
 
 ---
-
 ### US-303 : Trier les produits
 En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de ne voir que des produits qui m'"intéresse"
-<br>Description :
-* un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinisialiser le filtrage. Un filtrage du type : plus petit que ...; plus grand que ...; entre ... et ...; etc.
+- **Description :**  
+un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinitialiser le filtrage. Un filtrage du type : plus petit que ...; plus grand que ...; entre ... et ...; etc.
+
+- **Critères d’acceptation :**  
+  - Un bouton permettant d'accéder à un menu avec les différentes options de filtrage
+  - lorsqu'un tri est effectué, l'affichage change en accord avec le filtre
+  - Un bouton pour réinitialiser le filtre
+- **Priorité :** Haute
 
 ---
 
@@ -194,6 +204,11 @@ En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de 
 En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
 <br>Description :
 * un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
+- **Critères d’acceptation :**  
+  - L'affichage d'un bouton avec un symbole de panier "Ajouter au panier" permettant l'ajout au panier (un utilisateur sans compte doit en être aussi capable)
+  - Une notification qui indique que le produit a bien été ajouté au panier
+  - une petite fenêtre qui demande la quantité à ajouter au panier
+- **Priorité :** Haute
 
 ---
 
@@ -201,6 +216,11 @@ En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but
 En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le but d'acceder plus facilement au produit dans le futur.
 <br>Description :
 * un bouton qui ajoute le produit à la liste des favoris, l'utilisateur pourra ajouter le produit à la liste si il à un compte. Et la liste des favoris que l'on pourra acceder si l'on est connecté à un compte.
+- **Critères d’acceptation :**  
+  - Doit avoir un bouton permettant d'ajouter ou retirer des favoris
+  - Seuls les utilisateurs connecté peuvent ajouter des produits aux favoris
+  - le produit est sauvegardée à la liste même après déconnexion de l'utilisateur
+- **Priorité :** Moyenne
 
 ---
 
