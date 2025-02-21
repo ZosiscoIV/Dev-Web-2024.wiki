@@ -50,7 +50,25 @@ Les clients doivent pouvoir constituer et modifier facilement leur sélection de
 ---
 
 ## EPIC-003 - Gestion des produits
+### Description  
+Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits et comment ils sont gérer sur la plateforme, le triage, les filtres, l'ajout au panier ou aux favoris. Ainsi que les interactions qui permettent aux clients de naviguer efficacement parmi les produits
 
+
+### Problème à résoudre  
+ L'utilisateur devrait pouvoir facilement rechercher une catégorie ou un produit et pouvoir ajouter se produit à une liste de favoris ou au panier. Avoir de manière général une bonne expérience utilisateur.
+ 
+
+### Objectifs  
+- Permettre aux clients de rechercher, trier et filtrer pour trouver les produits souhaité le plus facilement possible
+- Offrir une expérience utilisateur intuitive
+-Favoriser la rétention client en proposant une liste de leurs items favoris pour leur faire gagner du temps
+- proposer les produits populaire en page d'accueil
+
+### Critères d’acceptation  
+- Les utilisateurs peuvent afficher une liste de produits avec différentes options de tri et filtrage
+- Les utilisateurs peuvent ajouter des articles au panier sans être connecté
+- les utilisateurs peuvent ajouter des articles aux favoris mais doivent être connecté
+- la page d'accueil doit déjà proposer des produits phares
 ---
 
 ## EPIC-004 - Gestion des comptes
