@@ -66,6 +66,10 @@ Les clients doivent pouvoir constituer et modifier facilement leur sélection de
 - Le panier affiche une liste détaillée des articles sélectionnés avec leurs quantités, prix unitaires et sous-totaux.  
 - Les modifications de quantités ou les suppressions d'articles sont reflétées instantanément dans le total de la commande.  
 
+
+### Maquette :
+![image](https://github.com/user-attachments/assets/e5a407ec-a710-4ba0-9f9a-750b9b635c23)
+
 ---
 
 ## EPIC-003 - Gestion des produits
