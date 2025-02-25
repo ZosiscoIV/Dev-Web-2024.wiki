@@ -4,73 +4,65 @@
 + Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
 ```
 
-# 1. Backend
+## **1. Backend**
 
-**Technologie choisie :** **Node.js avec Express.js**  
+### **Technologies choisies : Node.js avec Express.js**
 
-## 1.1 Justification du choix  
+#### **1.1 Justification du choix**
+**Pourquoi Node.js et Express.js ?**  
+- **Performance** : Node.js utilise un modèle d’exécution **asynchrone et non bloquant**, idéal pour gérer un grand nombre de requêtes simultanées, ce qui est essentiel pour un site e-commerce.
+- **Écosystème riche** : Avec **NPM**, de nombreuses bibliothèques permettent d’accélérer le développement (`jsonwebtoken` pour l’authentification, `multer` pour la gestion des images, `express-validator` pour la validation des données).
+- **JSON natif** : Node.js gère nativement le JSON, simplifiant la communication avec le frontend React.
+- **Scalabilité** : Adapté aux **microservices**, utile si Didier veut plus tard ajouter des fonctionnalités comme un système de recommandations de produits ou des notifications en temps réel.
 
-Node.js est un environnement d'exécution JavaScript basé sur le moteur V8 de Chrome, conçu pour créer des applications rapides et évolutives. Express.js, un framework minimaliste pour Node.js, permet de structurer une API efficace et légère.  
-
-### Avantages de Node.js + Express.js  
-- **Utilisation d'un seul langage (JavaScript) côté client et serveur**, ce qui simplifie le développement et la maintenance du projet.  
-- **Asynchrone et non-bloquant**, idéal pour les applications nécessitant une gestion efficace des requêtes simultanées, comme un site e-commerce.  
-- **Écosystème riche**, avec un large choix de bibliothèques via NPM.  
-- **Flexibilité**, permettant de choisir et de personnaliser les outils adaptés aux besoins spécifiques.  
-
-### Comparaison avec d'autres technologies  
-- **Django (Python) :** Plus structuré et complet, mais impose un changement de langage, ce qui pourrait ralentir l'équipe.  
-- **Spring Boot (Java) :** Très robuste pour les grandes applications, mais plus lourd et avec une courbe d'apprentissage plus complexe.  
-
-**Conclusion :** Express.js permet un développement rapide et efficace, tout en restant dans un environnement JavaScript familier.  
+**Comparaison avec d'autres technologies**  
+| Technologie | Avantages | Inconvénients |
+|-------------|----------|--------------|
+| **Django (Python)** | Sécurisé, structuré | Plus lent, moins optimisé pour des API JSON-first |
+| **Spring Boot (Java)** | Très robuste pour les grandes entreprises | Surdimensionné pour un e-commerce de taille moyenne |
+| **Laravel (PHP)** | Bonne intégration avec MySQL | Moins performant que Node.js pour les échanges API rapides |
 
 ---
 
-# 2. Backend : Base de données  
+## **2. Base de données**
 
-**Technologie choisie :** **MongoDB**  
+### **Technologie choisie : MySQL**
 
-## 2.1 Justification du choix  
+#### **2.1 Justification du choix**
+- **Fiabilité et robustesse** : **SGBD relationnel éprouvé**, parfait pour gérer les relations entre **produits, clients et commandes**.
+- **Transactions ACID** : Essentiel pour éviter des erreurs de stock ou de paiement lors d’achats simultanés.
+- **Bonne intégration avec Node.js** : Grâce à `mysql2` ou `Sequelize` (ORM), les interactions avec la base de données sont optimisées.
+- **Scalabilité** : MySQL permet une réplication des données et un bon support pour le **sharding**, utile si le projet s’étend.
 
-MongoDB est une base de données NoSQL orientée documents, adaptée aux applications modernes nécessitant flexibilité et scalabilité.  
-
-### Avantages de MongoDB  
-- **Modèle flexible**, permettant de stocker des données sous forme de documents JSON, facilement manipulables en JavaScript.  
-- **Scalabilité horizontale**, adaptée aux applications en croissance.  
-- **Intégration fluide avec Node.js**, grâce à des bibliothèques comme Mongoose.  
-
-### Comparaison avec d'autres technologies  
-- **PostgreSQL (relationnelle) :** Plus adapté aux systèmes nécessitant une structure stricte, mais moins flexible pour des données évolutives.  
-- **MySQL :** Très performant pour les bases relationnelles, mais MongoDB est plus naturel à utiliser en JavaScript.  
-
-**Conclusion :** MongoDB est un choix pertinent pour un projet e-commerce nécessitant flexibilité et performance en JavaScript.  
+**Comparaison avec d'autres bases de données**  
+| Technologie | Avantages | Inconvénients |
+|-------------|----------|--------------|
+| **PostgreSQL** | Plus puissant pour les traitements complexes | Moins performant pour des lectures fréquentes |
+| **MongoDB (NoSQL)** | Flexible pour les données non structurées | Moins adapté aux relations strictes entre entités e-commerce |
 
 ---
 
-# 3. Frontend  
+## **3. Frontend**
 
-**Technologie choisie :** **React.js**  
+### **Technologie choisie : React avec Next.js**
 
-## 3.1 Justification du choix  
+#### **3.1 Justification du choix**
+- **SEO amélioré** : Grâce au **Server-Side Rendering (SSR)**, Next.js optimise le référencement, crucial pour un site e-commerce.
+- **Performance** : Next.js propose aussi le **Static Site Generation (SSG)**, permettant de pré-générer les pages produits pour un chargement quasi-instantané.
+- **Facilité d’intégration avec une API REST/GraphQL** : Fonctionne parfaitement avec une API Node.js Express.
+- **Expérience utilisateur fluide** : Avec **React**, la navigation sera dynamique et rapide.
 
-React.js est une bibliothèque JavaScript développée par Meta, permettant de construire des interfaces utilisateur dynamiques et réactives.  
-
-### Avantages de React.js  
-- **Composants réutilisables**, facilitant la structuration du code pour tout ce qui est des affichages des produits notamment.  
-- **Performance élevée**, grâce au Virtual DOM qui optimise les mises à jour, utile notamment pour les changements dans le panier.  
-- **Écosystème riche**, avec des outils comme Next.js pour le rendu côté serveur (SSR) et Redux pour la gestion d’état.  
-
-### Comparaison avec d’autres technologies  
-- **Vue.js :** Plus simple à apprendre, mais moins utilisé dans les grandes applications complexes.  
-- **Angular :** Plus structuré et robuste, mais nécessite plus de configuration et d’apprentissage.  
-
-**Conclusion :** React.js est idéal pour développer une interface moderne, performante et évolutive, tout en restant en JavaScript.  
+**Comparaison avec d'autres technologies**  
+| Technologie | Avantages | Inconvénients |
+|-------------|----------|--------------|
+| **Vue.js (Nuxt.js)** | Similaire à React, avec un bon SSR | Communauté plus petite, moins utilisé en entreprise |
+| **Angular** | Très structuré et complet | Complexe et trop lourd pour un projet e-commerce moyen |
 
 ---
 
-# 4. Autres choix  
+## **4. Autres choix techniques**
+- **Authentification** : JWT (`jsonwebtoken`) pour la sécurité des connexions client et administrateur.
+- **Paiement** : **Stripe** ou **PayPal** pour la gestion des transactions.
+- **Stockage des images** : **Cloudinary** ou **AWS S3** pour héberger les images produits.
+- **Gestion des états** : **Redux Toolkit** ou **React Query** pour optimiser les appels API et la gestion des paniers clients.
 
-- **Gestion de versions :** **GitHub**, pour la collaboration et le suivi du code.  
-- **Hébergement backend :** **Vercel** (si Next.js est utilisé) ou **Railway/Render** pour un hébergement Node.js facile et scalable.  
-- **Hébergement base de données :** **MongoDB Atlas**, pour une gestion cloud sans maintenance serveur.  
-- **Gestion des dépendances :** **npm ou Yarn**, pour une gestion efficace des paquets JavaScript.  
