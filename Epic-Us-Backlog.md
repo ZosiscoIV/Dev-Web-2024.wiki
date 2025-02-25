@@ -93,7 +93,8 @@ Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits 
 - les utilisateurs peuvent ajouter des articles aux favoris mais doivent être connecté
 - la page d'accueil doit déjà proposer des produits phares
 
-![image](https://github.com/user-attachments/assets/7dca6c08-ec7a-473b-90f2-11d5fca6376f)
+![All categories (1)](https://github.com/user-attachments/assets/3bca5a05-91a4-4066-8721-76e6f7b1584a)
+
 
 
 ---
