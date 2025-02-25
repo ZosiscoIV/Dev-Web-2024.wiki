@@ -109,9 +109,11 @@ Les utilisateurs doivent pouvoir :
 - Se connecter et se déconnecter rapidement.
 - Ajouter de l'argent à leur compte pour faciliter le processus d'achat.
 - Mettre à jour leurs informations personnelles et leurs préférences.
+
 L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encourage l'engagement et la fidélisation.
 
 ### Objectifs
+
 - Création et suppression de compte : Permettre aux utilisateurs de s'inscrire rapidement et de supprimer leur compte si nécessaire.
 - Gestion de compte : Offrir une interface intuitive pour modifier et personnaliser les informations personnelles.
 - Connexion / Déconnexion : Assurer une connexion sécurisée et une déconnexion simple.
