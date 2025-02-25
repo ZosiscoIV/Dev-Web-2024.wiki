@@ -109,7 +109,7 @@ Les utilisateurs doivent pouvoir :
 - Se connecter et se déconnecter rapidement.
 - Ajouter de l'argent à leur compte pour faciliter le processus d'achat.
 - Mettre à jour leurs informations personnelles et leurs préférences.
-- L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encourage l'engagement et la fidélisation.
+L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encourage l'engagement et la fidélisation.
 
 ### Objectifs
 - Création et suppression de compte : Permettre aux utilisateurs de s'inscrire rapidement et de supprimer leur compte si nécessaire.
@@ -120,25 +120,15 @@ Les utilisateurs doivent pouvoir :
 
 ### Critères d’Acceptation
 
-- Création/Suppression de compte :
+* L'utilisateur peut créer son compte en fournissant les informations obligatoires.
 
-L'utilisateur peut créer son compte en moins de 2 minutes en fournissant les informations obligatoires.
-La suppression du compte demande une confirmation explicite et supprime toutes les données associées.
+* La suppression du compte demande une confirmation explicite et supprime toutes les données associées.
 
-- Gestion du Profil :
+* L'utilisateur peut modifier ses informations personnelles et voir les changements en temps réel.
 
-L'utilisateur peut modifier ses informations personnelles et voir les changements en temps réel.
-L’interface de gestion de compte est intuitive et responsive sur tous les types d'appareils.
+* Le processus de connexion et de déconnexion est rapide, sécurisé et inclut des mesures pour prévenir les accès non autorisés.
 
-- Connexion/Déconnexion :
-
-Le processus de connexion et de déconnexion est rapide, sécurisé et inclut des mesures pour prévenir les accès non autorisés.
-Les sessions expirent après une période définie d'inactivité pour renforcer la sécurité.
-
-- Transactions Financières :
-
-L’ajout de fonds et le paiement sont réalisés via des API sécurisées et respectent les normes de sécurité des transactions.
-L'utilisateur reçoit une confirmation (email ou notification) après chaque transaction réussie.
+* L’ajout de fonds et le paiement sont réalisés via des API sécurisées et respectent les normes de sécurité des transactions.
 
 
 # 3. User Stories
