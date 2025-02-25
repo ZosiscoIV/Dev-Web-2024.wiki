@@ -99,8 +99,46 @@ Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits 
 ---
 
 ## EPIC-004 - Gestion des comptes
+### Description
+Ce EPIC regroupe toutes les fonctionnalités liées à la gestion des comptes sur la plateforme. Il permet aux utilisateurs finaux et aux administrateurs de créer, modifier, personnaliser et supprimer leur compte. Il inclut également les processus de connexion/déconnexion, d'ajout de fonds et de paiement pour faciliter l'achat de produits.
 
----
+### Problème à résoudre
+Les utilisateurs doivent pouvoir :
+
+- Créer et gérer leur compte de manière autonome et sécurisée.
+- Se connecter et se déconnecter rapidement.
+- Ajouter de l'argent à leur compte pour faciliter le processus d'achat.
+- Mettre à jour leurs informations personnelles et leurs préférences.
+- L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encourage l'engagement et la fidélisation.
+
+### Objectifs
+- Création et suppression de compte : Permettre aux utilisateurs de s'inscrire rapidement et de supprimer leur compte si nécessaire.
+- Gestion de compte : Offrir une interface intuitive pour modifier et personnaliser les informations personnelles.
+- Connexion / Déconnexion : Assurer une connexion sécurisée et une déconnexion simple.
+- Gestion financière : Permettre l'ajout de fonds sur le compte et l'utilisation de ce solde pour payer des produits.
+- Administration : Pour les utilisateurs ayant des droits d'administration, offrir la possibilité de gérer et de personnaliser des réglages spécifiques.
+
+### Critères d’Acceptation
+
+- Création/Suppression de compte :
+
+L'utilisateur peut créer son compte en moins de 2 minutes en fournissant les informations obligatoires.
+La suppression du compte demande une confirmation explicite et supprime toutes les données associées.
+
+- Gestion du Profil :
+
+L'utilisateur peut modifier ses informations personnelles et voir les changements en temps réel.
+L’interface de gestion de compte est intuitive et responsive sur tous les types d'appareils.
+
+- Connexion/Déconnexion :
+
+Le processus de connexion et de déconnexion est rapide, sécurisé et inclut des mesures pour prévenir les accès non autorisés.
+Les sessions expirent après une période définie d'inactivité pour renforcer la sécurité.
+
+- Transactions Financières :
+
+L’ajout de fonds et le paiement sont réalisés via des API sécurisées et respectent les normes de sécurité des transactions.
+L'utilisateur reçoit une confirmation (email ou notification) après chaque transaction réussie.
 
 
 # 3. User Stories
