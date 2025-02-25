@@ -24,23 +24,26 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-![image](https://github.com/user-attachments/assets/4a3d2753-97f5-48d8-abff-34942614bff3)
+![image](https://github.com/user-attachments/assets/9965bbc2-d632-4042-99c5-547fe4b026ec)
 
 ### 1. Tables Principales et Relations
 
 ### `tblProduits`
-Cette table centralise les informations sur les produits (nom, prix, unité et taxe).
+Cette table centralise les informations sur les produits (nom, prix, unité, catégorie et taxe).
 
 - **Champs :**  
   - `id` (PK) : Identifiant unique du produit  
   - `nom` (char(255)) : Nom du produit  
   - `idUnite` (FK) : Unité de mesure du produit (ex : kg, litre)  
   - `prix` (float) : Prix du produit  
-  - `idTaxe` (FK) : Taxe appliquée au produit  
+  - `idTaxe` (FK) : Taxe appliquée au produit 
+  - `idCategorie` (FK) : Catégorie du produit 
 
 - **Relations :**  
   - `idUnite` (FK) → `tblUnite`  
   - `idTaxe` (FK) → `tblTaxe`  
+  - `idCategorie` (FK) → `tblCategorie`  
+
 
 ### `tblStock`
 Permet de gérer la disponibilité des produits en stock.
@@ -93,11 +96,11 @@ Permet aux clients de sauvegarder leurs produits préférés.
 ### 3. Structuration et Optimisation
 
 - **Normalisation :**  
-  - Éviter la redondance des informations grâce aux clés étrangères (`tblUnite`, `tblTaxe`).
+  - Éviter la redondance des informations grâce aux clés étrangères (`tblUnite`, `tblTaxe`, `tblCategorie`).
   - Relations bien définies pour assurer l'intégrité des données.
 
 - **Flexibilité et évolutivité :**  
-  - Possibilité d'ajouter de nouvelles unités (`tblUnite`) ou taxes (`tblTaxe`) sans impacter `tblProduits`.
+  - Possibilité d'ajouter de nouvelles unités (`tblUnite`), taxes (`tblTaxe`) ou catégories (`tblCategorie`) sans impacter `tblProduits`.
   - `tblStock` permet une gestion fine des disponibilités en magasin.
 
 ### Conclusion
