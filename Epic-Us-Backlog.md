@@ -92,6 +92,10 @@ Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits 
 - Les utilisateurs peuvent ajouter des articles au panier sans être connecté
 - les utilisateurs peuvent ajouter des articles aux favoris mais doivent être connecté
 - la page d'accueil doit déjà proposer des produits phares
+
+![image](https://github.com/user-attachments/assets/7dca6c08-ec7a-473b-90f2-11d5fca6376f)
+
+
 ---
 
 ## EPIC-004 - Gestion des comptes
