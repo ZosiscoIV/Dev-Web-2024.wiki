@@ -24,8 +24,85 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://github.com/user-attachments/assets/4a3d2753-97f5-48d8-abff-34942614bff3)
+
+### 1. Tables Principales et Relations
+
+### `tblProduits`
+Cette table centralise les informations sur les produits (nom, prix, unité et taxe).
+
+- **Champs :**  
+  - `id` (PK) : Identifiant unique du produit  
+  - `nom` (char(255)) : Nom du produit  
+  - `idUnite` (FK) : Unité de mesure du produit (ex : kg, litre)  
+  - `prix` (float) : Prix du produit  
+  - `idTaxe` (FK) : Taxe appliquée au produit  
+
+- **Relations :**  
+  - `idUnite` (FK) → `tblUnite`  
+  - `idTaxe` (FK) → `tblTaxe`  
+
+### `tblStock`
+Permet de gérer la disponibilité des produits en stock.
+
+- **Champs :**  
+  - `idProduit` (PK, FK) : Référence au produit  
+  - `quantite` (int) : Quantité en stock  
+  - `stock` (boolean) : Indique si le produit est en stock  
+  - `dateLivraison` (Date) : Date de réapprovisionnement  
+
+- **Relation :**  
+  - `idProduit` (FK) → `tblProduits` (1,1)  
+
+### `tblClients`
+Stocke les informations des clients.
+
+- **Champs :**  
+  - `id` (PK) : Identifiant du client  
+  - `nom` (char(255)) : Nom du client  
+  - `prenom` (char(255)) : Prénom du client  
+  - `adresseMail` (char(255)) : Adresse email (peut être NULL)  
+  - `tel` (char(255)) : Téléphone (peut être NULL)  
+
+### 2. Gestion des Transactions
+
+### `tblCommandes`
+Gère les commandes passées par les clients.
+
+- **Champs :**  
+  - `idProduit` (PK, FK) : Produit commandé  
+  - `idClient` (PK, FK) : Client ayant passé commande  
+  - `quantite` (int) : Quantité commandée  
+  - `dateCommande` (Date) : Date de la commande  
+
+- **Relations :**  
+  - `idProduit` (FK) → `tblProduits`  
+  - `idClient` (FK) → `tblClients`  
+
+### `tblFavoris`
+Permet aux clients de sauvegarder leurs produits préférés.
+
+- **Champs :**  
+  - `idProduit` (PK, FK) : Produit favori  
+  - `idClient` (PK, FK) : Client ayant ajouté le produit  
+
+- **Relations :**  
+  - `idProduit` (FK) → `tblProduits`  
+  - `idClient` (FK) → `tblClients`  
+
+### 3. Structuration et Optimisation
+
+- **Normalisation :**  
+  - Éviter la redondance des informations grâce aux clés étrangères (`tblUnite`, `tblTaxe`).
+  - Relations bien définies pour assurer l'intégrité des données.
+
+- **Flexibilité et évolutivité :**  
+  - Possibilité d'ajouter de nouvelles unités (`tblUnite`) ou taxes (`tblTaxe`) sans impacter `tblProduits`.
+  - `tblStock` permet une gestion fine des disponibilités en magasin.
+
+### Conclusion
+Cette conception assure une gestion efficace des produits, clients et commandes tout en permettant l’évolution future du site e-commerce.
+
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
