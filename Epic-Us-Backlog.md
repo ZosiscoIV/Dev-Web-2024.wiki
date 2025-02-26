@@ -41,9 +41,8 @@ Cette fonctionnalité permet au gérant de gérer les produits disponibles dans 
 * Une notification est envoyée lorsque le stock atteint 5 unités ou devient insuffisant pour une commande
 * Une date de réapprovisionnement peut être ajoutée pour chaque produit hors stock
 ### Maquette : 
-![image](https://github.com/user-attachments/assets/407ac41b-d0d6-4cb7-9bf3-603d5b37d02a)
-![image](https://github.com/user-attachments/assets/e4087237-7d1a-4050-88ee-4b39d29e79e7)
-
+![image](https://github.com/user-attachments/assets/f818e0db-6d8a-42b0-ad04-d15237a98029)
+![image](https://github.com/user-attachments/assets/ebd483f1-d02d-4d5f-8430-512107a2dcb5)
 
 ---
 
@@ -177,7 +176,21 @@ Le gérant pourra renseigner le nom du produit, sa quantité initiale et son sta
 
 ---
 
-### US-103 – Modifier un produit du stock
+### US-103 – Recevoir une alerte lorsque le stock atteint un seuil critique
+En tant que gérant, je veux être averti lorsque la quantité d’un produit est inférieure à 5 unités, afin de recommander ce produit avant qu’il soit épuisé.
+
+**Description :** 
+Lorsqu’un produit atteint le seuil de 5 unités, une notification visuelle apparaîtra pour alerter le gérant.
+
+**Critères d’acceptation :** 
+* Une notification s’affiche dès qu’un produit passe sous 5 unités
+
+**Priorité :** Elevée
+
+
+---
+
+### US-104 – Modifier un produit du stock
 En tant que gérant, je veux modifier un produit de l’inventaire, afin de changer ses informations par rapport au marché.
 
 **Description :**
@@ -198,7 +211,7 @@ Le gérant doit pouvoir modifier un produit via un bouton dédié. Une confirmat
 
 ---
 
-### US-104 – Supprimer un produit du stock
+### US-105 – Supprimer un produit du stock
 En tant que gérant, je veux supprimer un produit définitivement de l’inventaire, afin de garder uniquement les produits disponibles sur le marché.
 
 **Description :**
@@ -219,7 +232,7 @@ Le gérant doit pouvoir supprimer un produit via un bouton dédié. Une confirma
 
 ---
 
-### US-105 – Mettre un produit hors stock
+### US-106 – Changer l'état d'un produit
 En tant que gérant, je veux pouvoir marquer un produit comme hors stock, afin de suivre les articles temporairement indisponibles.
 
 **Description :** 
@@ -234,7 +247,7 @@ Cette fonctionnalité permettra de modifier l’état d’un produit et de le me
 
 ---
 
-### US-106 – Afficher la date de réapprovisionnement
+### US-107 – Afficher la date de réapprovisionnement
 En tant que gérant, je veux indiquer une date de réapprovisionnement prévue pour un produit hors stock, afin de planifier mes commandes et d’informer le client.
 
 **Description :** 
@@ -248,28 +261,15 @@ Un champ permettra d’entrer ou de modifier la date de réapprovisionnement pou
 
 ---
 
-### US-107 – Recevoir une alerte lorsque le stock atteint un seuil critique
-En tant que gérant, je veux être averti lorsque la quantité d’un produit est inférieure à 5 unités, afin de recommander ce produit avant qu’il soit épuisé.
-
-**Description :** 
-Lorsqu’un produit atteint le seuil de 5 unités, une notification visuelle apparaîtra pour alerter le gérant.
-
-**Critères d’acceptation :** 
-* Une notification s’affiche dès qu’un produit passe sous 5 unités
-
-**Priorité :** Elevée
-
-
----
-
-### US-108 – Alerter l’utilisateur si le stock est insuffisant pour une commande
-En tant qu'utilisateur, je veux être averti si la quantité demandée d’un produit est insuffisante, afin d’ajuster mes besoins ou de planifier une alternative.
+### US-108 – Alerter l’utilisateur lors d'un problème
+En tant qu'utilisateur, je veux être averti si la quantité demandée d’un produit est insuffisante, afin d’ajuster mes besoins ou de planifier une alternative ou si il y a tout autre problème.
 
 **Description :**
 Lorsqu’un utilisateur tente de commander une quantité supérieure à celle disponible en stock, une alerte s’affichera et il pourra ajuster la quantité.
 
 **Critères d’acceptation :**
 * Lorsqu’un client sélectionne une quantité trop élevée, une alerte s’affiche.
+* Lorsqu'un client a un problème quelconque, une alerte s'affiche.
 
 **Priorité :** Moyenne
 
