@@ -22,7 +22,7 @@ Example de ce que on veut faire:
 ## Technologies choisies
 
 * Backend : Node.js, mysql
-* Frontend : Angular 
+* Frontend : React
 * ... 
 
 ## Site du projet
