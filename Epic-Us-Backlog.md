@@ -394,8 +394,36 @@ En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le b
 - **Priorité :** Moyenne
 
 ---
+### US-401 - Création et suppression d'un compte
+<br>Épic: Gestion des comptes
+<br>Code US: US-019
+<br>Importance: Haute
+<br>En tant que: Utilisateur final
+<br>Il faut: Créer ou supprimer un compte avec email et mot de passe
+<br>Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
+<br>
+<br>
+Description:
 
-## US-401 - Gestion des comptes
+* Création : Formulaire d’inscription avec validation des données.
+
+* Suppression : Option de suppression dans les paramètres du compte, avec confirmation par email.
+
+Critères d’acceptation:
+<br>
+* Email unique et valide requis pour la création.
+
+* Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
+
+* Suppression définitive des données après confirmation.
+
+Tâches techniques:
+
+* API /register (POST) pour la création.
+
+* API /delete-account (DELETE) pour la suppression.
+
+### US-402 - Gestion des comptes
 En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
 <br>Valeur pour le client : Accès personnalisé et sauvegarde des préférences.
 <br>Description :
@@ -414,6 +442,79 @@ Tâches techniques :
 * Créer une API pour l'inscription et la validation des comptes.
 * Ajouter une interface utilisateur pour le formulaire d'inscription.
 * Configurer un service d'envoi d'email pour les confirmations.
+
+### US-403 - Connexion et déconnexion
+Épic: Gestion des comptes
+Code US: US-021
+Importance: Haute
+En tant que: Utilisateur final
+Il faut: Me connecter/déconnecter avec mon email et mot de passe
+Afin de: Accéder à mon compte en toute sécurité.
+<br>
+Description:
+
+* Formulaire de connexion avec gestion de session JWT.
+
+* Bouton de déconnexion dans le menu utilisateur.
+<br>
+Critères d’acceptation:
+
+* Redirection vers le dashboard après connexion.
+
+* Destruction du token JWT après déconnexion.
+<br>
+Tâches techniques:
+
+* Middleware de vérification de session.
+### US-404 - Rechargement du solde
+Épic: Gestion financière
+Code US: US-022
+Importance: Haute
+En tant que: Utilisateur final
+Il faut: Ajouter de l’argent à mon compte via carte bancaire
+Afin de: Acheter des produits/services sur la plateforme.
+<br>
+Description:
+
+* Interface de paiement sécurisée (Stripe).
+
+* Mise à jour instantanée du solde.
+<br>
+Critères d’acceptation:
+
+* Prise en charge des cartes Visa/Mastercard.
+
+* Confirmation par email après rechargement.
+<br>
+Tâches techniques:
+
+* Intégration de l’API.
+
+* Endpoint /add-balance (POST).
+US-023 - Paiement sécurisé
+Épic: Gestion financière
+Code US: US-023
+Importance: Haute
+En tant que: Utilisateur final
+Il faut: Payer mes commandes avec le solde de mon compte
+Afin de: Finaliser mes achats rapidement.
+<br>
+Description:
+
+* Sélection du mode de paiement "Solde du compte" au checkout.
+
+* Génération d’un reçu PDF après transaction.
+<br>
+Critères d’acceptation:
+
+* Vérification du solde avant validation.
+
+* Historique des transactions accessible dans le profil.
+<br>
+
+Tâches techniques:
+
+* API /process-payment (POST).
 
 ---
 
