@@ -491,7 +491,7 @@ Tâches techniques:
 * Intégration de l’API.
 
 * Endpoint /add-balance (POST).
-US-023 - Paiement sécurisé
+###  US-405 - Paiement sécurisé
 Épic: Gestion financière
 Code US: US-023
 Importance: Haute
