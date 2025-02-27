@@ -24,7 +24,7 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-![image](https://github.com/user-attachments/assets/9965bbc2-d632-4042-99c5-547fe4b026ec)
+![image](https://github.com/user-attachments/assets/a4ca4fad-8f04-46f1-8e2f-af1b4f9120c4)
 
 ### 1. Tables Principales et Relations
 
