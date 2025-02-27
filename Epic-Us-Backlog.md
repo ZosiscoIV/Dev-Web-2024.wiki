@@ -357,7 +357,7 @@ Tâches techniques :
 - Retourner les produits correspondant à la recherche
 
 ---
-### US-302 : Avoir les différentes catégories de produits
+### US-302 : trier les produits par catégorie
 **En tant que client, je souhaite pouvoir trier les produits par catégorie afin de ne voir que des produits qui de la catégorie qui m'intéresse m'"intéresse"**
 
 - **Description :**  
@@ -369,16 +369,14 @@ un bouton avec un menu déroulant qui permet à l'utilisateur d'afficher les art
 - **Priorité :** Moyenne
 
 ---
-### US-303 : Trier les produits
-En tant que client, je souhaite pouvoir filtrer les produits par prix,  afin de ne voir que des produits qui m'"intéresse"
+### US-303 : Gèrer les favoris
+En tant que client j'aimerais pouvoir afficher les produits mis en favoris afin de voir mes produits préféré. 
 - **Description :**  
-un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouton pour réinitialiser le filtrage. Un filtrage du type : plus petit que ...; plus grand que ...; entre ... et ...; etc.
+Un affichage qui montre les produits mis en favoris.
 
 - **Critères d’acceptation :**  
-  - Un bouton permettant d'accéder à un menu avec les différentes options de filtrage
-  - lorsqu'un tri est effectué, l'affichage change en accord avec le filtre
-  - Un bouton pour réinitialiser le filtre
-- **Priorité :** Haute
+  - Un affichage différent avec que les produits favoris de l'utilisateur
+- **Priorité :** Moyenne
 
 ---
 
@@ -391,6 +389,39 @@ En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le b
   - Seuls les utilisateurs connecté peuvent ajouter des produits aux favoris
   - le produit est sauvegardée à la liste même après déconnexion de l'utilisateur
 - **Priorité :** Moyenne
+
+---
+
+### US-305 : Gérer l'affichage
+En tant que client je voudrais voir les produits trié que je cherche pour que ce soit plus simple
+<br>Description :
+* Après avoir trier par catégorie ou bien par mot clé l'affichage principale de la page change et affiche le résultat du triage.
+- **Critères d’acceptation :**  
+  - L'affichage doit changer après un nouveau triage
+  - L'affichage doit être cohérent avec le triage (catégorie fruits affiche des fruits).
+- **Priorité :** Haute
+
+---
+
+### US-306 : Gérer l'affichage des catégories
+En tant que client j'aimerais avoir un menu déroulant avec les différentes catégories sur lesquels je peux trié les produits afin de faire une recherche ciblé
+<br>Description :
+* L'envoie d'une requête à la DB pour en retirer les différentes catégories disponible pour ensuite les afficher dans un menu.
+- **Critères d’acceptation :**  
+  - L'utilisateur doit pouvoir voir les différentes catégories
+  - L'affichage doit être cohérent les catégories disponible (épicerie donc pas de meubles, voitures, etc.)
+- **Priorité :** Haute
+
+---
+
+### US-307 : Voir les informations complémentaire d'un produit
+En tant que client j'aimerais pouvoir voir les informations complémentaire d'un produit désiré (comme ces allèrgènes)
+<br>Description :
+* une page supplémentaire qui s'affiche une fois qu'un produit est sélectionné et qui montre toutes les informations complémentaire du produit tel que les allergènes.
+- **Critères d’acceptation :**  
+  - L'utilisateur doit pouvoir accèder à la page avec les infos
+  - L'affichage doit être cohérent avec le produits (allèrgènes des bananes alors que c'est des fraises).
+- **Priorité :** Haute
 
 ---
 ### US-401 - Création et suppression d'un compte
