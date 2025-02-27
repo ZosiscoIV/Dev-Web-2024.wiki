@@ -72,23 +72,22 @@ Les clients doivent pouvoir constituer et modifier facilement leur sélection de
 ---
 
 ## EPIC-003 - Gestion des produits
-### Description  
-Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits et comment ils sont gérer sur la plateforme, le triage, les filtres, l'ajout au panier ou aux favoris. Ainsi que les interactions qui permettent aux clients de naviguer efficacement parmi les produits
+### Description
+Cette fonctionnalités regroupe toutes les fonctionnalités liées aux produits et comment ils sont gérer sur la plateforme, le triage, les filtres, l'ajout aux favoris. Ainsi que les interactions qui permettent aux clients de naviguer efficacement parmi les produits
 
 
 ### Problème à résoudre  
- L'utilisateur devrait pouvoir facilement rechercher une catégorie ou un produit et pouvoir ajouter se produit à une liste de favoris ou au panier. Avoir de manière général une bonne expérience utilisateur.
+ L'utilisateur devrait pouvoir facilement rechercher une catégorie ou un produit et pouvoir ajouter se produit à une liste de favoris (ou au panier). Avoir de manière général une bonne expérience utilisateur.
  
 
 ### Objectifs  
 - Permettre aux clients de rechercher, trier et filtrer pour trouver les produits souhaité le plus facilement possible
 - Offrir une expérience utilisateur intuitive
--Favoriser la rétention client en proposant une liste de leurs items favoris pour leur faire gagner du temps
+- Favoriser la rétention client en proposant une liste de leurs items favoris pour leur faire gagner du temps
 - proposer les produits populaire en page d'accueil
 
 ### Critères d’acceptation  
 - Les utilisateurs peuvent afficher une liste de produits avec différentes options de tri et filtrage
-- Les utilisateurs peuvent ajouter des articles au panier sans être connecté
 - les utilisateurs peuvent ajouter des articles aux favoris mais doivent être connecté
 - la page d'accueil doit déjà proposer des produits phares
 
@@ -321,6 +320,18 @@ Le montant total du panier doit être recalculé dynamiquement en fonction des a
 
 ---
 
+### US-204 : ajouter le produit au panier
+En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
+<br>Description :
+* un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
+- **Critères d’acceptation :**  
+  - L'affichage d'un bouton avec un symbole de panier "Ajouter au panier" permettant l'ajout au panier (un utilisateur sans compte doit en être aussi capable)
+  - Une notification qui indique que le produit a bien été ajouté au panier
+  - une petite fenêtre qui demande la quantité à ajouter au panier
+- **Priorité :** Haute
+
+---
+
 ### US-301 : Rechercher un produits par son nom dans le but de gagner du temps
  
 En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
@@ -371,19 +382,7 @@ un bouton avec un menu déroulant qui permettra de filtrer par prix, et un bouto
 
 ---
 
-### US-304 : ajouter le produit au panier
-En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
-<br>Description :
-* un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
-- **Critères d’acceptation :**  
-  - L'affichage d'un bouton avec un symbole de panier "Ajouter au panier" permettant l'ajout au panier (un utilisateur sans compte doit en être aussi capable)
-  - Une notification qui indique que le produit a bien été ajouté au panier
-  - une petite fenêtre qui demande la quantité à ajouter au panier
-- **Priorité :** Haute
-
----
-
-### US-305 : ajouter le produit aux favoris
+### US-304 : ajouter le produit aux favoris
 En tant que client, je souhaite pouvoir ajouter le produit aux favoris dans le but d'acceder plus facilement au produit dans le futur.
 <br>Description :
 * un bouton qui ajoute le produit à la liste des favoris, l'utilisateur pourra ajouter le produit à la liste si il à un compte. Et la liste des favoris que l'on pourra acceder si l'on est connecté à un compte.
