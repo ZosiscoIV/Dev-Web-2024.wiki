@@ -307,7 +307,7 @@ L'utilisateur doit pouvoir retirer facilement un produit de son panier, en un cl
 
 ---
 
-### US-203 : Mise à jour automatique du total de la commande  
+### US-203 : Mise à jour automatique du total de la commande lors d'une suppression ou une modification
 **En tant qu'utilisateur, je veux voir le total de ma commande se mettre à jour automatiquement lorsque je modifie mon panier.**  
 
 - **Description :**  
@@ -320,8 +320,8 @@ Le montant total du panier doit être recalculé dynamiquement en fonction des a
 
 ---
 
-### US-204 : ajouter le produit au panier
-En tant que client, je souhaite pouvoir ajouter le produit au panier dans le but de les acheter.
+### US-204 : ajouter un produit au panier
+En tant que client, je souhaite pouvoir ajouter au produit au panier dans le but de l'acheter.
 <br>Description :
 * un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
 - **Critères d’acceptation :**  
