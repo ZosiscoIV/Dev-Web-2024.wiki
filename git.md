@@ -6,29 +6,19 @@
 ```
 ## 1. Explication et justification du git workflow utilisé
 
-### **A corriger**
+Le workflow Git du projet repose sur Feature Branching pour structurer le développement et assurer un code stable :
 
----
+Branches principales :
 
-Je propose 1 branche main, 1 branche dev et une branche/dev.
+- `` main `` → Code stable et validé.
+- `` dev `` → Intégration des nouvelles fonctionnalités.
+Développement des fonctionnalités :
 
-Dans tout les cas, 1 branches main (quand la fonctionnalité est complète)  et une branche dev (pour la review et le test)
+Chaque EPIC ou User Story est développée sur une branche `` feature/* ``.
+- Fusion dans `` dev `` via une Pull Request après revue de code.
+- Gestion des correctifs :
 
-pourquoi ce workflow : 
+`` bugfix/* `` → Correction des bugs en développement.
 
-- permet d'avoir une branche tampon (dev) ou l'on peut corriger nos erreurs, tester et approuvé le bon fonctionnement d'une fonctionnalité.
 
-- car une branche par fonctionnalité serait trop car chaque dev a plusieurs fonctionnalité.
-
-- Chaque dev à sa branche et ne devra pas en théorie perturbé l'espace de travail des autres
-
-- la branche main peut à tout moment être envoyer au client 
-
-Potentiel problème : 
-- comment on fait pour certaines fonctionnalité qui sont dépendantes d'autres (et ces autres sont la responsabilité d'un autre dev) ???
-
-sites utilisé : 
-https://about.gitlab.com/topics/version-control/what-is-git-workflow/
-https://www.atlassian.com/git/tutorials/comparing-workflows
-
----
+Ce workflow favorise une collaboration fluide, une meilleure traçabilité et un code de qualité.
