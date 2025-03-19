@@ -19,3 +19,4 @@
 _Lien vers la doc, ou directement la documentation_
 
 ## 3. Outils utilisés pour développer et tester l'API 
+On a utilisé un containaire Docker pour la base de donnée et on accede a distance avec mySql Workbench pour verifier les manipulations.
