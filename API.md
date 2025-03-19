@@ -15,6 +15,13 @@
 ```
 ## 1. Choix de conception pour l'API
 
+REST (Représentation State Transfer)
+Pourquoi ? :
+- Basé sur HTTP avec des endpoints clairs (GET, POST, PUT, DELETE). => utile pour nous
+- Simple et largement adopté.
+- Bonne sécurité (les cliens ne peuvent  pas distinguer s'ils sont connectés directement au serveur
+final, ou à un intermédiaire en chemin)
+
 ## 2. Documentation de l'API
 _Lien vers la doc, ou directement la documentation_
 
