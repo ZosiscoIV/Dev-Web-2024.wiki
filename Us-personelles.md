@@ -66,7 +66,7 @@ Cette fonctionnalité affichera une liste des produits disponibles dans le stock
 
 ---
 
-Antoine 
+Antoine Bontems
 ### US-201 : Modifier la quantité d'un produit dans le panier  
 **En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
 
