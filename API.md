@@ -19,12 +19,12 @@ REST (Représentation State Transfer)
 Pourquoi ? :
 - Basé sur HTTP avec des endpoints clairs (GET, POST, PUT, DELETE). => utile pour nous
 - Simple et largement adopté.
-- Bonne sécurité (les cliens ne peuvent  pas distinguer s'ils sont connectés directement au serveur
+- Bonne sécurité (les cliens ne peuvent pas distinguer s'ils sont connectés directement au serveur
 final, ou à un intermédiaire en chemin)
 
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+![image](https://github.com/user-attachments/assets/d3e62b9a-d4ab-4432-ab25-43c639bb68e0)
 
 ## 3. Outils utilisés pour développer et tester l'API 
-On a utilisé un containaire Docker pour la base de donnée et on accede a distance avec mySql Workbench pour verifier les manipulations.
+On a utilisé un container Docker pour la base de donnée et on accède à distance avec MySQL Workbench pour vérifier les manipulations.
 Node.js et express pour faire les requêtes vers la base de données
