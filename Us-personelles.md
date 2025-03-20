@@ -85,7 +85,7 @@ Tâches techniques :
 
 ---
 
-US-401 - Création et suppression d'un compte
+### US-401 - Création et suppression d'un compte
 
 Épic: Gestion des comptes
 Code US: US-019
