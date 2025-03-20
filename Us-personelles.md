@@ -86,27 +86,29 @@ Tâches techniques :
 ---
 
 
-US-301 : Rechercher un produits par son nom dans le but de gagner du temps
+### US-301 : Rechercher un produits par son nom dans le but de gagner du temps
+ 
 En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
-Valeur pour le client : recherche rapide des produits.
-Description :
-
-Lorsque l'utilisateur navigue sur notre site d'e-commerce il peut-être vite submerger d'information, une barre de recherche permet de cibler le/les * articles que l'utilisateur est susceptible de vouloir pour lui faire gagner du temps et rendre sa navigation dans le site plus simple et user-friendly.
-La recherche est disponible via une barre de recherche disponible en permanence dans l'en-tête donc accessible depuis "n'importe quelle page"
-Lorsque l'utilisateur tape un nom de produits, les produits correspondant s'affichent sur la page
+<br>Valeur pour le client : recherche rapide des produits.
+<br>Description :
+* Lorsque l'utilisateur navigue sur notre site d'e-commerce il peut-être vite submerger d'information, une barre de recherche permet de cibler le/les  * articles que l'utilisateur est susceptible de vouloir pour lui faire gagner du temps et rendre sa navigation dans le site plus simple et user-friendly.
+* La recherche est disponible via une barre de recherche disponible en permanence dans l'en-tête donc accessible depuis "n'importe quelle page"
+* Lorsque l'utilisateur tape un nom de produits, les produits correspondant s'affichent sur la page 
+*
+<br>
 
 Critères d’acceptation :
+* Chaque produits doit pouvoir être retrouver à partir de son nom
+* Afficher un message d'erreur si le nom ne correspond à aucun produits
+* La liste est composé du nom du produit, de son prix
+<br>
 
-Chaque produits doit pouvoir être retrouver à partir de son nom
-Afficher un message d'erreur si le nom ne correspond à aucun produits
-La liste est composé du nom du produit, de son prix
-
-Tâches techniques : *Frontend :
-
-Ajouter une barre de recherche
-Afficher les produits filtré dans une liste
-Backend :
-Retourner les produits correspondant à la recherche
+Tâches techniques :
+*Frontend : 
+- Ajouter une barre de recherche
+- Afficher les produits filtré dans une liste
+* Backend : 
+- Retourner les produits correspondant à la recherche
 
 
 ---
