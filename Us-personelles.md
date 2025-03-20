@@ -85,7 +85,7 @@ Tâches techniques :
 
 ---
 
-
+Théo Cahuzac
 ### US-301 : Rechercher un produits par son nom dans le but de gagner du temps
  
 En tant que client, je souhaite pouvoir chercher des produits par nom avec une barre de recherche
@@ -113,7 +113,7 @@ Tâches techniques :
 
 ---
 
-
+Thomas Girboux
 ### US-401 - Création et suppression d'un compte
 
 Épic: Gestion des comptes
