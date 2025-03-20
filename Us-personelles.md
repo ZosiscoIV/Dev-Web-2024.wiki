@@ -28,50 +28,38 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+### US-101- Lister les produits en stock
+En tant que gérant, je veux voir la liste complète des produits disponibles, leur quantité actuelle, leur prix et leur statut (en stock/hors stock), afin de mieux gérer l’état de mon inventaire et d’anticiper les commandes.
 
+**Description :**
 
+Cette fonctionnalité affichera une liste des produits disponibles dans le stock avec leur nom, quantité actuelle, prix et statut. Un tri sera possible sur le nom et un filtre sur la catégorie ou le statut.
 
+**Critères d’acceptation :** 
+* Une interface affiche tous les produits avec leur nom, quantité, prix et statut
+* Les produits hors stock sont clairement signalés
+* Possibilité de filtrer par catégorie ou statut
 
+**Priorité :** Elevée
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Taches techniques :** 
+* Créer une base de données des produits (tables stock, produit, catégorie, taxe).
+* Développer une interface d’affichage et de triage.
+**EndPoints**
+1. Lister les produits
+* Endpoint: GET /api/products
+* Description: obtenir la liste des produits dans le stock.
+* Response: Détails de chaque produit (nom, prix, quantité, en stock ou pas).
+* Status codes:
+    * 500 : Erreur avec la base de donnée.
+    * 404 : Aucun produit trouvé.
+2. Lister les catégories
+* Endpoint : GET /api/categorie
+* Description : obtenir la liste de toutes les catégories
+* Response : identifiant et la catégorie associée
+* Status codes :
+    * 500 : Erreur avec la base de donnée.
+    * 404 : Aucun produit trouvé.
 
 
 
