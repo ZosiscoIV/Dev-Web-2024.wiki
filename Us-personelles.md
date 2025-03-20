@@ -29,7 +29,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
-Ann-Lore 
+Ann-Lore Schoonyans
 ### US-101- Lister les produits en stock
 En tant que gérant, je veux voir la liste complète des produits disponibles, leur quantité actuelle, leur prix et leur statut (en stock/hors stock), afin de mieux gérer l’état de mon inventaire et d’anticiper les commandes.
 
@@ -66,7 +66,7 @@ Cette fonctionnalité affichera une liste des produits disponibles dans le stock
 
 ---
 
-
+Antoine 
 ### US-201 : Modifier la quantité d'un produit dans le panier  
 **En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
 
