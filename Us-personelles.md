@@ -28,6 +28,8 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+
+
 ### US-101- Lister les produits en stock
 En tant que gérant, je veux voir la liste complète des produits disponibles, leur quantité actuelle, leur prix et leur statut (en stock/hors stock), afin de mieux gérer l’état de mon inventaire et d’anticiper les commandes.
 
