@@ -85,6 +85,36 @@ Tâches techniques :
 
 ---
 
+US-401 - Création et suppression d'un compte
+
+Épic: Gestion des comptes
+Code US: US-019
+Importance: Haute
+En tant que: Utilisateur final
+Il faut: Créer ou supprimer un compte avec email et mot de passe
+Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
+
+Description:
+
+Création : Formulaire d’inscription avec validation des données.
+
+Suppression : Option de suppression dans les paramètres du compte, avec confirmation par email.
+
+Critères d’acceptation:
+
+Email unique et valide requis pour la création.
+
+Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
+
+Suppression définitive des données après confirmation.
+
+Tâches techniques:
+
+API /register (POST) pour la création.
+
+API /delete-account (DELETE) pour la suppression.
+
+---
 
 
 
