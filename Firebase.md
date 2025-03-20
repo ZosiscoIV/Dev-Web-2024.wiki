@@ -11,3 +11,5 @@
 ## 3. Récupération de données
 
 ## 4. Infos utiles pour comprendre le travail effectué et l'utilisation de Firebase au sein de votre projet
+
+Info utile --> (on l'utilise pas :D)
