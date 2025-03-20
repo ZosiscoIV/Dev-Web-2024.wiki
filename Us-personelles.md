@@ -62,4 +62,29 @@ Cette fonctionnalité affichera une liste des produits disponibles dans le stock
     * 404 : Aucun produit trouvé.
 
 
+---
+
+
+### US-201 : Modifier la quantité d'un produit dans le panier  
+**En tant qu'utilisateur, je veux modifier la quantité d'un produit dans mon panier pour ajuster ma commande.**  
+
+- **Description :**  
+L'utilisateur doit pouvoir changer la quantité d’un article déjà présent dans le panier sans avoir à le supprimer puis le rajouter.  
+- **Critères d’acceptation :**  
+  - Chaque produit dans le panier affiche un champ de sélection ou un bouton pour modifier la quantité.  
+  - En augmentant ou diminuant la quantité, le sous-total du produit est recalculé dynamiquement.  
+  - Une validation empêche les quantités négatives ou supérieures au stock disponible.  
+  - Le total général du panier est recalculé automatiquement.  
+- **Priorité :** Élevée  
+
+Tâches techniques :
+* Vérifier que la quantité ne puisse pas être modifiée si le produit n'est pas disponible en stock en assez grande quantité 
+* Empêcher la quantité de passer en négatif
+* Si la quantité atteint zéro, afficher un message de validation à l'utilisateur pour le retirer du panier ou le remettre à 1
+
+
+---
+
+
+
 
