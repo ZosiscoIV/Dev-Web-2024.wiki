@@ -25,6 +25,13 @@ final, ou à un intermédiaire en chemin)
 ## 2. Documentation de l'API
 ![image](https://github.com/user-attachments/assets/d3e62b9a-d4ab-4432-ab25-43c639bb68e0)
 
+![image](https://github.com/user-attachments/assets/9c12c1be-aae3-4d80-bfd9-8c00488d1c29)
+
+![image](https://github.com/user-attachments/assets/2f5502c9-04f8-48a9-ac7c-642c61ce067e)
+
+![image](https://github.com/user-attachments/assets/d11b2234-b01b-4403-8c94-c0c2eb83a318)
+
+
 ## 3. Outils utilisés pour développer et tester l'API 
 On a utilisé un container Docker pour la base de donnée et on accède à distance avec MySQL Workbench pour vérifier les manipulations.
 Node.js et express pour faire les requêtes vers la base de données
