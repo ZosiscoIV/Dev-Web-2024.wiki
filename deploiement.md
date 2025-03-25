@@ -11,16 +11,35 @@
 
 ## 1. Choix du serveur d'hébergement
 
+Pour le serveur d'hébergement nous avons sans grande surprise choisit un de nos vps OVH, par curiosité nous avons été voir le prix pour un vps (de chez OVH) et selon notre estimation de nos besoins, le prix est de 9,60€/mois sur 24 mois.
+Pourquoi un vps ? Car c'est un bon compromis entre performance et prix. Et il laisse plus de contrôle qu'un hébergement mutualisé par exemple.
+
+Pour l'hébergeur nous sommes chez OVH.
+
+### Configuration du Serveur
+
+Notre serveur est configuré de la manière suivante :
+- Système d'exploitation : Debian 12
+- Serveur web : Nginx
+- Gestion des processus :  ? pour Node.js
+- Base de données : MySQL
+- Sécurisation : Tout ce qu'on à fait durant le TP de sécurisation des vps (fail2ban, accès ssh, fermeture ports inutile, parfeu iptables)
+
+
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-## 2. Choix du serveur d'hébergement
+## 2. Technique de déploiement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Idéalement, notre installation ressemblera à ça : 
 
-## 3. Technique de déploiement
+--- 
+![Capture d'écran 2025-03-25 181447](https://github.com/user-attachments/assets/ea648f68-6a27-4fc7-adb0-0d1510619cc4)
+
+---
+
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
-## 4. Automatisation (CI/CD)
+## 3. Automatisation (CI/CD)
 
 
