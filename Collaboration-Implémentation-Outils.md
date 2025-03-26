@@ -44,32 +44,46 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+On organise une réunion chaque semaine pour discuter de l'avancement du projet, des problèmes rencontrés et des prochaines étapes à réaliser. Nous utilisons un gestionnaire de tâches pour suivre le projet, et chaque membre est responsable de ses tâches. Pour communiquer, on utilise principalement Dicord et on s'entraide aussi en cours quand c'est possible.
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+
+L'ambiance est globalement positive, on s'entend bien et on peut facilement proposer des idées. On rencontre pas mal de difficultés techniques, mais on essaie de s’entraider pour avancer ensemble. Parfois, la coordination est compliquée, mais en discutant régulièrement, on arrive à se répartir le travail de manière efficace.
 
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+On utilisons GitHub Projets, ce qui nous permetde garder une bonne vue d’ensemble du projet et de savoir où chacun en est. Les tâches sont organisées en colonnes : Backlog, Ready, In Progress, In Review et Done. Chaque Epic est assignée à un membre et ses User Stories associées avancent au fur et à mesure.
+
 
 ## 3.2 Gestionnaire de temps
 
+On essaye d'estimer le temps passé sur chaque tâche à partir de GitHub Projets pour mieux s'organiser.
+
 ## 3.3 Outils de communication et de partage
+
+On communique principalement via Discord et on partage tous les fichiers et le code sur GitHub.
 
 ## 3.4 Outils de développement
 
 _[IDE, extensions, test, etc...]_
+Les outils de développement utilisés sont :
+
+* VS Code pour l'édition du code
+
+* Docker pour la gestion des conteneurs et le déploiement local.
+
+* GitHub pour gérer les versions du code avec un workflow basé sur les branches (dev, feature, etc.).
+
+* VPN pour l'hébergement du site web
 
 ## 3.5 Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
+Pour l’instant, on n’utilise pas d'autres outils spécifiques.
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+On essaie de garder un code propre et bien organisé en suivant des conventions de codage claires (indentation, organisation des fichiers, etc.). On fait systématiquement des Code Reviews : avant qu’un changement soit validé, un autre membre doit le relire et donner son avis. Pour ça, on passe par les Pull Requests sur GitHub.
