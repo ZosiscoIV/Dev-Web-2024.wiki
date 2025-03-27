@@ -44,6 +44,8 @@ Idéalement, notre installation ressemblera à ça :
 
 
 Schéma pas exactement exact, mais c'est en attendant d'en faire un beau comme celui-ci.
+
+
 ---
 
 
