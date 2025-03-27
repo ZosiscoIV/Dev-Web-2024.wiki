@@ -61,9 +61,7 @@ On update dans le Dockerfile les fichiers à COPY, on construit l'image et on la
 - Docker & Docker Compose : Conteneurisation de l’application
 - Nginx : Proxy inverse pour gérer le trafic web
 
-L'automatisation n'est pas encore en place.
-
 
 ## 3. Automatisation (CI/CD)
-
+L'automatisation n'est pas encore en place. On a quelques fonctionnalité mais pas encore fonctionnel.
 
