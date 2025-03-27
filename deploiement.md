@@ -11,6 +11,8 @@
 
 ## 1. Choix du serveur d'hébergement
 
+**Voir dia P6.1 du cours (page 8)**
+
 Pour le serveur d'hébergement nous avons sans grande surprise choisit un de nos vps OVH, par curiosité nous avons été voir le prix pour un vps (de chez OVH) et selon notre estimation de nos besoins, le prix est de 9,60€/mois sur 24 mois.
 Pourquoi un vps ? Car c'est un bon compromis entre performance et prix. Et il laisse plus de contrôle qu'un hébergement mutualisé par exemple.
 
@@ -39,6 +41,23 @@ Idéalement, notre installation ressemblera à ça :
 
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+Schéma à venir.
+
+
+### méthodologie de déploiement du code
+Quand le code est valide et est prêt à être envoyer en production (donc quand on le push dans le main).
+On update dans le Dockerfile les fichiers à COPY, on construit l'image et on la teste localement. Enfin on va sur le vps et on pull l'image sur le vps et on le lance.
+
+
+
+
+### Outils Utilisés
+- Git & GitHub : Gestion du code source
+- Docker & Docker Compose : Conteneurisation de l’application
+- Nginx : Proxy inverse pour gérer le trafic web
+
+L'automatisation n'est pas encore en place.
+
 
 ## 3. Automatisation (CI/CD)
 
