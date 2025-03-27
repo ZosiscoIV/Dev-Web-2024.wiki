@@ -32,6 +32,11 @@ Notre serveur est configuré de la manière suivante :
 
 ## 2. Technique de déploiement
 
+On update dans le Dockerfile les fichiers à COPY, on construit l'image et on la teste localement. Enfin on va sur le vps et on pull l'image sur le vps.
+On fait ça pour les 3 containers (front, back et db) et avec un docker-compose on gère le tout en allouant des volumes, un network personnalisé et en mappant les différents ports.
+=> en bonne route
+
+
 Idéalement, notre installation ressemblera à ça : 
 
 --- 
