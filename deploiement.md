@@ -10,6 +10,7 @@
 ```
 
 ## 1. Choix du serveur d'hébergement
+[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 IP du site : http://54.36.181.253/
 
@@ -30,12 +31,11 @@ Notre serveur est configuré de la manière suivante :
 - Sécurisation : Tout ce qu'on à fait durant le TP de sécurisation des vps (fail2ban, accès ssh, fermeture ports inutile, parfeu iptables)
 
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 ## 2. Technique de déploiement
 
 On update dans le Dockerfile les fichiers à COPY, on construit l'image et on la teste localement. Enfin on va sur le vps et on pull l'image sur le vps.
-On fait ça pour les 3 containers (front, back et db) et avec un docker-compose on gère le tout en allouant des volumes, un network personnalisé et en mappant les différents ports.
+On fait ça pour les 3 containers (front, back et db) et avec un docker-compose on gère le tout en allouant des volumes, un network personnalisé pour que les différents container communiquent entre eux et en mappant les différents ports.
 => en bonne route
 
 
