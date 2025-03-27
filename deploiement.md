@@ -11,6 +11,8 @@
 
 ## 1. Choix du serveur d'hébergement
 
+IP du site : http://54.36.181.253/
+
 **Voir dia P6.1 du cours (page 8)**
 
 Pour le serveur d'hébergement nous avons sans grande surprise choisit un de nos vps OVH, par curiosité nous avons été voir le prix pour un vps (de chez OVH) et selon notre estimation de nos besoins, le prix est de 9,60€/mois sur 24 mois.
