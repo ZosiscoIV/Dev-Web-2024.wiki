@@ -42,7 +42,9 @@ On fait ça pour les 3 containers (front, back et db) et avec un docker-compose 
 Idéalement, notre installation ressemblera à ça : 
 
 --- 
-![Capture d'écran 2025-03-25 181447](https://github.com/user-attachments/assets/ea648f68-6a27-4fc7-adb0-0d1510619cc4)
+
+![IMG_0052](https://github.com/user-attachments/assets/f58afac9-5c50-40e5-9867-bae972937cb4)
+
 
 
 Schéma pas exactement exact, mais c'est en attendant d'en faire un beau comme celui-ci.
