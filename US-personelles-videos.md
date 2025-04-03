@@ -18,3 +18,9 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+---
+Théo Cahuzac : 
+
+- https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/Pr%C3%A9sentation%20US%20perso%20Th%C3%A9o_cahuzac.webm?csf=1&web=1&e=d1TGXg
+---
