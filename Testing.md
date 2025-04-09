@@ -61,7 +61,13 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## 4.2 Etudiant 2
+## 4.2 Etudiant 2 /Théo Cahuzac
+Bilan personnel : 
+Je galère, j'ai plein d'erreur. je travaille dessus
+
+_[Lien vers le code de test produit par l'étudiant]_
+
+_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
 ## 4.3 Etudiant 3
 
