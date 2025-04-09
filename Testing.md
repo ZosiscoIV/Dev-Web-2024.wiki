@@ -23,6 +23,7 @@ INDIVIDUEL
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+Les tests unitaires ont été principalement utilisés pour vérifier le bon fonctionnement de chaque composant et fonction de l'application indépendamment. Pour cela, on l'a fait avec Jest parce qu'il est facile de l'intégrer avec React, simple pour l'écriture des tests et on sait réaliser le code Coverage.
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
@@ -53,13 +54,26 @@ INDIVIDUEL
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Etudiant 1 /Ann-Lore Schoonyans
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+Bilan personnel : 
+Des tests unitaires ont été mis en place pour US1- Lister les produits en stock. Ces tests vérifient des fonctions ou des composants. Il y a 13 tests unitaires qui ont été développés dans plusieurs fichiers. A partir du coverage, on peut voir qu'il y a encore des améliorations à faire ainsi que de créer plus de tests pour mieux couvrir le code.
+
+![image](https://github.com/user-attachments/assets/d0b656a5-ccba-4a39-9924-67f254f6660c)
+
+Les fichiers sont dans components et hooks : 
+
+[ProductTable.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/components/ProductTable.test.tsx)
+
+[Filters.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/components/Filters.test.tsx)
+
+[useProducts.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/hooks/useProducts.test.tsx)
 
 ## 4.2 Etudiant 2 /Théo Cahuzac
 Bilan personnel : 
