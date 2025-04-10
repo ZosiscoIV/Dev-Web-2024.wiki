@@ -83,7 +83,18 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## 4.3 Etudiant 3
+## 4.3 Etudiant 3 / Antoine Bontems
 
-## 4.4 Etudiant 4
+Bilan personnel : OUI
 
+_[Lien vers le code de test produit par l'étudiant]_
+
+_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+## 4.4 Etudiant 4 / Thomas Girboux
+
+Bilan personnel :
+
+_[Lien vers le code de test produit par l'étudiant]_
+
+_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
