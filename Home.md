@@ -7,7 +7,7 @@ Nom | Pseudo Github | Epic | US personnelle décrite | US personelle implément
 BONTEMS Antoine | ZosiscoIV | Gestion du panier | [Lien US] | [Lien US] 
 SCHOONYANS Ann-Lore | Ann-Lore | Gestion du stock | [Lien US] | [Lien US] 
 GIRBOUX Thomas | TheReturnedABought | Contacter le Service Client | [Lien US] | [Lien US] 
-CAHUZAC Theo | Theo-Cahuzac/Barry_... | Recherche de Produits | [Lien US] | [Lien US] 
+CAHUZAC Theo | Theo-Cahuzac/BarryVanAllen | Recherche de Produits | [Lien US] | [Lien US] 
 WU Jiale | Panda05782 | Touriste | [Lien US] | [Lien US] 
 
 
