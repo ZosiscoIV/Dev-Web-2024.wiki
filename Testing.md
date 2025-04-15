@@ -27,6 +27,14 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
+L'outils de test : Jest (avec babel pour traduire le tsx/jsx)
+Nombre de test : 1 fichier de test par fichier (fichier intéressant à tester) + min 1 fichier de test unitaire par US
+code coverage : 
+Méthodo pour les valeurs d'inputs : Mock de notre base de données et copies des valeurs présente (pomme, banane, etc.) avec bien sur des requêtes vides, avec n'importe quoi dedans, etc.
+Tableau input/ output : 
+couverture des tests : 
+liens vers les codes de test : 
+étudiant qui à mis en place le système pour les test : Anne-Lore
 
 [A indiquer : 
 - l'outil de test
@@ -41,12 +49,26 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+L'outils de test : 
+Nombre de test : 
+code coverage : 
+Méthodo pour les valeurs d'inputs :
+Tableau input/ output : 
+couverture des tests : 
+liens vers les codes de test : 
+étudiant qui à mis en place le système pour les test : 
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+L'outils de test : 
+Nombre de test : 
+code coverage : 
+Méthodo pour les valeurs d'inputs : 
+Tableau input/ output : 
+couverture des tests : 
+liens vers les codes de test : 
+étudiant qui à mis en place le système pour les test :
 
 # 3. Rapport de test et interprétation
 
