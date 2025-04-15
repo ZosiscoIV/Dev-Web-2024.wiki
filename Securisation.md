@@ -103,7 +103,7 @@ Classement des menaces par risque :
 
 ### Cross-site Scripting : Valider et  echapper toutes les entrées utilisateur qui se reflète sur la page web, Utilisation de DOMPurify. **Quasi implémenté** ⚠️
 
-**config **: 
+**config ** : 
 - DOMPurify qui échappe les entrées
 - D'autres à vérifier
 
@@ -114,11 +114,11 @@ Classement des menaces par risque :
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
 
-Mettre a jours les logiciels (nginx, linux, MySQL, etc).
-Surveiller les logs pour toute activité suspecte.
-Monitoring de ressources, si la bande passante grimpe en flèche, c'est pas bon.
-Scan de vulnérabilité régulière.
-Faire des backup régulièrement.
+- Mettre a jours les logiciels (nginx, linux, MySQL, etc).
+- Surveiller les logs pour toute activité suspecte.
+- Monitoring de ressources, si la bande passante grimpe en flèche, c'est pas bon.
+- Scan de vulnérabilité régulière.
+- Faire des backup régulièrement.
 
 ## 1.5 Diagramme de flux de données
 
@@ -126,10 +126,24 @@ Faire des backup régulièrement.
 # 2. Sécurisation
 
 [Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+Pour l'appli : 
+- Fichier .env avec toutes les variables sensibles.
+- DOMPurify pour le cross-scripting
 
+Pour la DB : 
+- Création d'un compte au droit limité pour la DB (pour ne pas utiliser root).
+- Utilisation de requêtes paramétrées.
+- Isolation de la db avec aucune communication depuis l'extérieur.
+
+Pour le serveur :
+- utilisation de HTTPS
+- Utilisation de JSON web Token
+ 
 # 3. Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+
+Je prévois de demander à Robin le hacker si j'ai fini d'ici la, sinon on a utilisé l'application d'OWASP, OWASP ZAP.
 
 # 4. Cadre légal
 
@@ -137,13 +151,26 @@ Faire des backup régulièrement.
 
 [Présentation des contraintes légales s'appliquant à votre application]
 
+Notre incroyable site web doit respecter plusieurs contrainte légal.
+
+**la super RGPD qui est trop cool** :  Vu que pour notre site on "utilise" leurs nom, prénom, etc. on doit s'y plier.
+
+
+**Responsabilité légale** :
+Comme nous la mentionnée plein de fois Monsieur Schalkwijk, si il y à une faille de sécurité et qu'il est prouvé que on est en faute (parce que on à pas mis des choses assez bonne en place par exemple) on est tenu responsable et j'ai un peu oublié mais ca sent pas bon pour nous.
+
+
 ## 4.2 Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
+Déjà, tout ce qui à été cité plus haut en terme de sécurité. Ensuite, nous n'utilisons pas de cookies de tracking type Google Analytics. Une page dédiée à la politique de traitement des données sera ajoutée, pour faire plaisir à la RGPD.
+
+
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+
 
 
 
