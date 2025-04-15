@@ -24,9 +24,22 @@ ASPECTS LEGAUX
 ## 1.1 Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
+- Le code,  
 - la DB
 - et le serveur. ]
+
+### Dans le code : 
+- Les premiers éléments à sécuriser sont les variables environnemental. Tout ce qui concerne les nom de db, nom de user pour la db et les mots de passe associé.
+- le code en lui-même, par exemple avec du cross-site scripting ca permettrait d'injecter du code et voler des données à d'autres utilisateurs.
+- 
+
+### Dans la DB : 
+- les informations personnelle des clients (identifiant et mdp pour les comptes, num de carte bancaire, etc.) qui pourrait servir a du phishing.
+- La DB en elle-même, les injections sql peuvent permettre de se connecter en root à la DB (et donc tout supprimer ou voler).
+
+### Dans le serveur :
+- les tokens d'identifications aux comptes.
+- le serveur en lui-même (avec les attaque DOS).
 
 ## 1.2 Risques
 
@@ -34,8 +47,16 @@ ASPECTS LEGAUX
   - quelles menaces risquent de l'impacter, 
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
-
 Classez ces menaces en fonction du risque.]
+
+Dans le code : 
+var env : 
+- Menace : l'exposition des variables au public)
+- probabilité : élevé, à partir du moment ou les variables sont "sorti" il faut les considérer comme compromise.
+- Impact : élevé, Si un attaquant accède à ces informations, il peut obtenir un accès total à la base de données 
+- Risque : élevé, si c'est compromis, c'est la cata.
+
+
 
 ## 1.3 Contre-mesures
 
