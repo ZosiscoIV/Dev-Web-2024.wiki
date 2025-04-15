@@ -115,11 +115,25 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 
 ## 4.3 Etudiant 3 / Antoine Bontems
 
-Bilan personnel : OUI
+Bilan personnel : Les tests permettent de valider toutes les actions limites de l'utilisateur et de vérifier que le comportement est bien celui attendu
 
-_[Lien vers le code de test produit par l'étudiant]_
+[Lien vers les tests du panier](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_cart_v3/frontend/app/cart/cartClient.test.jsx)
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+ PASS  app/cart/cartClient.test.jsx
+  √ directly changes quantity using input field (13 ms)
+  √ prevents quantity from exceeding stock (99 ms)                                                              
+  √ shows alert when exceeding stock manually (24 ms)                                                           
+  √ updates total dynamically when quantities change (16 ms)                                                    
+  √ renders correctly when cart becomes empty (41 ms)                                                           
+  Cart component                                                                                                
+    √ renders all items with correct quantities and total (113 ms)                                              
+    √ increases quantity when + button is clicked (23 ms)                                                       
+    √ decreases quantity when - button is clicked (18 ms)                                                       
+    √ removes item from cart when quantity is 0 and user confirms (19 ms)                                       
+    √ does not remove item if user cancels the confirm dialog (15 ms)                                           
+                                                                                                                
+![image](https://github.com/user-attachments/assets/eb23707d-719f-43f2-8e9e-2d1ad901d4e9)
+
 
 ## 4.4 Etudiant 4 / Thomas Girboux
 
