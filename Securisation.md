@@ -49,22 +49,76 @@ ASPECTS LEGAUX
   - et quel impact de l'attaque qui résulterait de cette menace.  
 Classez ces menaces en fonction du risque.]
 
-Dans le code : 
-var env : 
-- Menace : l'exposition des variables au public)
-- probabilité : élevé, à partir du moment ou les variables sont "sorti" il faut les considérer comme compromise.
-- Impact : élevé, Si un attaquant accède à ces informations, il peut obtenir un accès total à la base de données 
-- Risque : élevé, si c'est compromis, c'est la cata.
+---
+### Dans le code : 
+### **var env** : 
+- **Menace** : l'exposition des variables au public.
+- **probabilité** : élevé, à partir du moment ou les variables sont "sorti" il faut les considérer comme compromise.
+- **Impact** : élevé, Si un attaquant accède à ces informations, il peut obtenir un accès total à la base de données 
+- **Risque** : élevé, si c'est compromis, c'est la cata.
+
+### **le code** : 
+- **Menace** : Injection de script malveillant, ce qui permet de voler des info sensibles à d'autres utilisateurs.
+- **probabilité** : moyenne, ça dépend aussi de comment est gèré les info des utilisateurs
+- **Impact** :élevé, si des info sont volé, pas bon.  
+- **Risque** : élevé.
+
+---
+
+### Dans la DB :
+- **Menace** : Injection SQL, qui peut mener a des vol de données et d'autres choses.
+- **probabilité** : élevé, c'est considéré comme une des attaques les plus simples à mettre en place et les plus utilisé.
+- **Impact** : élevé, si la base de données est compromise c'est la cata, elles contiennent souvent les données sensible. et aussi DOS = pas cool.
+- **Risque** : **très** élevé, risque de vol de données d'utilisateurs!
+
+---
+### Dans le serveur :
+- **Menace** : vol de données via http par exemple.
+- **probabilité** : élevé, http est pas sécurisé donc c'est assez simple a récupéré des données qui passent par http.
+- **Impact** : élevé, vol de données sensibles, usurpation d'identité.
+- **Risque** : élevé.
+
+---
 
 
+Classement des menaces par risque : 
+- S tier : injections sql
+- A tier : le reste
 
 ## 1.3 Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
+### Variable environnemental : utilisation de fichier .env, ne jamais le commiter (donc le mettre dans un .gitignore. **Implémenté** ✅
+
+**config** : 
+- Fichier .env contenant DB_USER, DB_PASSWORD, DB_HOST, etc. 
+- Fichier .gitignore contient .env pour éviter les fuites.
+- Dans le code pour le backend, utilisation de process.env. exemple : "database: process.env.DB_NAME"
+
+### Injections SQL : Utilisation de requête parametrées (exemple dans le cours) Pas **encore implémenté** ❌
+
+-
+- 
+
+### Cross-site Scripting : Valider et  echapper toutes les entrées utilisateur qui se reflète sur la page web, Utilisation de DOMPurify. **Quasi implémenté** ⚠️
+
+**config **: 
+- DOMPurify qui échappe les entrées
+- D'autres à vérifier
+
+### Token et HTTP : Utilisation de JSON web token, limité la durée de vie des token d'authentification. Utiliser du HTTPS. **Pas encore implémenté** ❌
+
+
 ## 1.4 Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+
+Mettre a jours les logiciels (nginx, linux, MySQL, etc).
+Surveiller les logs pour toute activité suspecte.
+Monitoring de ressources, si la bande passante grimpe en flèche, c'est pas bon.
+Scan de vulnérabilité régulière.
+Faire des backup régulièrement.
 
 ## 1.5 Diagramme de flux de données
 
