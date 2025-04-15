@@ -98,12 +98,20 @@ Les fichiers sont dans components et hooks :
 [useProducts.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/hooks/useProducts.test.tsx)
 
 ## 4.2 Etudiant 2 /Théo Cahuzac
-Bilan personnel : 
-Je galère, j'ai plein d'erreur. je travaille dessus
+Bilan personnel :  
+Pour l'instant voici un aperçu de mes tests unitaires sur le fichiers avec mon US principale (US-301-recherche de produits avec barre de recherche) + test sur le Header de la page principale.
+Il y à 10 test au total, tous sont passées, le test coverage est convenable même si il y à quelques lignes a revoir.
 
 _[Lien vers le code de test produit par l'étudiant]_
 
+- [SearchResults.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/site_version1/frontend/app/main/components/SearchResults.test.tsx)
+- [Header.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/site_version1/frontend/app/main/components/Header.test.tsx)
+
+
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+![Capture d'écran 2025-04-15 104101](https://github.com/user-attachments/assets/421d965b-0523-4088-9a6a-86aeb17bc4a1)
+
 
 ## 4.3 Etudiant 3 / Antoine Bontems
 
