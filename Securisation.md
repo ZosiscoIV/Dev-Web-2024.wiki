@@ -107,8 +107,8 @@ Classement des menaces par risque :
 - DOMPurify qui échappe les entrées
 - D'autres à vérifier
 
-### Token et HTTP : Utilisation de JSON web token, limité la durée de vie des token d'authentification. Utiliser du HTTPS. **Pas encore implémenté** ❌
-
+### Token et HTTP : Utilisation de JSON web token, limité la durée de vie des token d'authentification. Utiliser du HTTPS. **En cours d'implémentation** ⚠️
+=> https front ✅
 
 ## 1.4 Suivi de la sécurisation
 
