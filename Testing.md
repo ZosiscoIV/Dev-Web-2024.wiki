@@ -31,10 +31,11 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 - Nombre de test : 1 fichier de test par fichier (fichier intéressant à tester) + min 1 fichier de test unitaire par US
 - code coverage : 
 - Méthodo pour les valeurs d'inputs : Mock de notre base de données et copies des valeurs présente (pomme, banane, etc.) avec bien sur des requêtes vides, - avec n'importe quoi dedans, etc.
-- Tableau input/ output : 
-- couverture des tests : 
-- liens vers les codes de test : 
-- étudiant qui à mis en place le système pour les test : Anne-Lore
+- Tableau input/ output : Voir dans la section test 
+- couverture des tests : Voir dans la section test
+- liens vers les codes de test : Voir dans la section test
+- étudiant qui à mis en place le système pour les test : Ann-Lore, Antoine, Théo
+
 
 [A indiquer : 
 - l'outil de test
@@ -49,26 +50,26 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-- L'outils de test : 
-- Nombre de test : 
+- L'outils de test : Jest
+- Nombre de test : Bonne question
 - code coverage : 
-- Méthodo pour les valeurs d'inputs :
+- Méthodo pour les valeurs d'inputs : Tester tout les résultats possibles pour les routes implémentées 
 - Tableau input/ output : 
 - couverture des tests : 
 - liens vers les codes de test : 
-- étudiant qui à mis en place le système pour les test : 
+- étudiant qui à mis en place le système pour les test : Antoine
 
 
 ## 2.3 Tests end-to-end : Bilan 
 
-- L'outils de test : 
-- Nombre de test : 
-- code coverage : 
-- Méthodo pour les valeurs d'inputs :
-- Tableau input/ output : 
-- couverture des tests : 
-- liens vers les codes de test : 
-- étudiant qui à mis en place le système pour les test : 
+- L'outil de test : Cypress (tests end-to-end simulant l’expérience utilisateur réelle dans le navigateur)
+- Nombre de tests : Bonne question mais on lira pas ça.
+- Code coverage : non mesuré automatiquement, mais couverture fonctionnelle étendue via interactions DOM ; possibilité d’ajout via `cypress-coverage` si besoin
+- Méthodologie pour les valeurs d'input : 
+- Tableaux input/output : Voir dans la section test
+- Couverture des tests : Tous les scénarios utilisateurs principaux sont testés. Possibilité de compléter avec des tests de navigation.
+- Lien vers les codes de test : Voir dans la section test
+- Étudiant qui a mis en place le système de test : Ann-Lore
 
 # 3. Rapport de test et interprétation
 
