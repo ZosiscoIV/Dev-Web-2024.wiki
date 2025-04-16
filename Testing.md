@@ -79,24 +79,12 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 
 ## 4.1 Etudiant 1 /Ann-Lore Schoonyans
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
-
-_[Lien vers le code de test produit par l'étudiant]_
-
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
-
 Bilan personnel : 
-Des tests unitaires ont été mis en place pour US1- Lister les produits en stock. Ces tests vérifient des fonctions ou des composants. Il y a 13 tests unitaires qui ont été développés dans plusieurs fichiers. A partir du coverage, on peut voir qu'il y a encore des améliorations à faire ainsi que de créer plus de tests pour mieux couvrir le code.
+Des tests unitaires ont été mis en place pour US1-Lister les produits en stock. Ces tests vérifient des fonctions pour mettre le statut du produit ainsi que sa date de livraison. Il y a 12 tests unitaires qui ont été développés dans le fichier frontend/app/inventaire/models. Les tests d'intégrations (7 tests) appellent des fonctions (jest.Mock) et vérifient si cela donne le résultat attendu. Il y a aussi des tests vérifiant sur la page web si les éléments apparaissent correctement (6 tests). Il y a un test End to End qui teste le comportement d'un ajout de produit fait avec Cypress. A partir du coverage, on peut voir qu'il y a encore des améliorations à faire ainsi que de créer plus de tests pour mieux couvrir le code.
 
-![image](https://github.com/user-attachments/assets/d0b656a5-ccba-4a39-9924-67f254f6660c)
+![image](https://github.com/user-attachments/assets/caa78467-2983-4c5a-96fe-97fea1ea565a)
 
-Les fichiers sont dans components et hooks : 
-
-[ProductTable.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/components/ProductTable.test.tsx)
-
-[Filters.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/components/Filters.test.tsx)
-
-[useProducts.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/test_US1/frontend/app/inventaire/hooks/useProducts.test.tsx)
+Les fichiers sont dans frontend/app/inventaire/components, hooks et frontend/cypress/e2e.
 
 ## 4.2 Etudiant 2 /Théo Cahuzac
 Bilan personnel :  
