@@ -128,6 +128,8 @@ Bilan personnel : Les tests permettent de valider toutes les actions limites de 
 
 Bilan personnel :
 
-_[Lien vers le code de test produit par l'étudiant]_
+https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/backend/authController.test.js
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+![Screenshot 2025-04-17 012513](https://github.com/user-attachments/assets/01810116-58cb-4acb-bfc1-4eff0000c6a0)
+
