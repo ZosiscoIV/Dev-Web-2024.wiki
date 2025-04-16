@@ -131,5 +131,6 @@ Bilan personnel :
 https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/backend/authController.test.js
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
-![Screenshot 2025-04-17 012513](https://github.com/user-attachments/assets/01810116-58cb-4acb-bfc1-4eff0000c6a0)
+
+![Screenshot 2025-04-17 013936](https://github.com/user-attachments/assets/f1efa306-b983-4344-830e-1127293ac6e3)
 
