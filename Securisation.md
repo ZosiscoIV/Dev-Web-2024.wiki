@@ -125,19 +125,18 @@ Classement des menaces par risque :
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
-Pour l'appli : 
-- Fichier .env avec toutes les variables sensibles.
+- Fichier .env avec toutes les variables sensibles. 🆗
 - DOMPurify pour le cross-scripting
 
 Pour la DB : 
-- Création d'un compte au droit limité pour la DB (pour ne pas utiliser root).
-- Utilisation de requêtes paramétrées.
+- Création d'un compte au droit limité pour la DB (pour ne pas utiliser root). 🆗
+- Utilisation de requêtes paramétrées. 🆗
 - Isolation de la db avec aucune communication depuis l'extérieur.
+- Mot de passe crypté 🆗 (Thomas 🦀) 
 
 Pour le serveur :
-- utilisation de HTTPS
-- Utilisation de JSON web Token
+- utilisation de HTTPS 🆗 (Theo)
+- Utilisation de JSON web Token 🆗 (Thomas 🦀)
  
 # 3. Validation de la sécurité
 
