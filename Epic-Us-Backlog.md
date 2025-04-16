@@ -424,34 +424,29 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 - **Priorité :** Haute
 
 ---
-### US-401 - Création et suppression d'un compte
-<br>Épic: Gestion des comptes
-<br>Code US: US-019
-<br>Importance: Haute
-<br>En tant que: Utilisateur final
-<br>Il faut: Créer ou supprimer un compte avec email et mot de passe
-<br>Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
-<br>
-<br>
+Thomas Girboux
+### US-401 - Création d'un compte
+
+Épic: Gestion des comptes
+Code US: US-019
+Importance: Haute
+En tant que: Utilisateur final
+Il faut: Créer ou supprimer un compte avec email et mot de passe
+Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
+
 Description:
 
-* Création : Formulaire d’inscription avec validation des données.
-
-* Suppression : Option de suppression dans les paramètres du compte, avec confirmation par email.
+Création : Formulaire d’inscription avec validation des données.
 
 Critères d’acceptation:
-<br>
-* Email unique et valide requis pour la création.
 
-* Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
+Email unique et valide requis pour la création.
 
-* Suppression définitive des données après confirmation.
+Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
 
 Tâches techniques:
 
-* API /register (POST) pour la création.
-
-* API /delete-account (DELETE) pour la suppression.
+API /register (POST) pour la création.
 
 ### US-402 - Gestion des comptes
 En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
