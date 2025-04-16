@@ -96,9 +96,9 @@ Classement des menaces par risque :
 - Fichier .gitignore contient .env pour éviter les fuites.
 - Dans le code pour le backend, utilisation de process.env. exemple : "database: process.env.DB_NAME"
 
-### Injections SQL : Utilisation de requête parametrées (exemple dans le cours) Pas **encore implémenté** ❌
+### Injections SQL : Utilisation de requête parametrées (exemple dans le cours) **implémenté** ✅ ⚠️
 
--
+- requêtes parametré 
 - 
 
 ### Cross-site Scripting : Valider et  echapper toutes les entrées utilisateur qui se reflète sur la page web, Utilisation de DOMPurify. **Quasi implémenté** ⚠️
