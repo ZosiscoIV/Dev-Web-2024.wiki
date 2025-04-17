@@ -60,6 +60,9 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 - étudiant qui à mis en place le système pour les test : Antoine
 
 
+![image](https://github.com/user-attachments/assets/5f1ad257-9cfc-48c2-94b2-d20e81b3d1aa)
+
+
 ## 2.3 Tests end-to-end : Bilan 
 
 - L'outil de test : Cypress (tests end-to-end simulant l’expérience utilisateur réelle dans le navigateur)
