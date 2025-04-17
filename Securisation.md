@@ -31,13 +31,12 @@ site : https://l2-9.ephec-ti.be
 - et le serveur. ]
 
 ### Dans le code : 
-- Les premiers éléments à sécuriser sont les variables environnemental. Tout ce qui concerne les nom de db, nom de user pour la db et les mots de passe associé.
-- le code en lui-même, par exemple avec du cross-site scripting ca permettrait d'injecter du code et voler des données à d'autres utilisateurs.
+- Les données sensibles qui ne doivents absolument pas être dans le code. Tout ce qui concerne les nom de db, nom de user pour la db et les mots de passe associé.
+- Les entrées d'un utilisateur (ses inputs)
 - 
 
 ### Dans la DB : 
-- les informations personnelle des clients (identifiant et mdp pour les comptes, num de carte bancaire, etc.) qui pourrait servir a du phishing.
-- La DB en elle-même, les injections sql peuvent permettre de se connecter en root à la DB (et donc tout supprimer ou voler).
+- Les différents comptes à haut privilège (root, etc.)
 
 ### Dans le serveur :
 - les tokens d'identifications aux comptes.
@@ -59,7 +58,7 @@ Classez ces menaces en fonction du risque.]
 - **Impact** : élevé, Si un attaquant accède à ces informations, il peut obtenir un accès total à la base de données 
 - **Risque** : élevé, si c'est compromis, c'est la cata.
 
-### **le code** : 
+### **Les inputs des utilisateurs** : 
 - **Menace** : Injection de script malveillant, ce qui permet de voler des info sensibles à d'autres utilisateurs.
 - **probabilité** : moyenne, ça dépend aussi de comment est gèré les info des utilisateurs
 - **Impact** :élevé, si des info sont volé, pas bon.  
@@ -82,7 +81,6 @@ Classez ces menaces en fonction du risque.]
 
 ---
 
-
 Classement des menaces par risque : 
 - S tier : injections sql
 - A tier : le reste
@@ -91,7 +89,7 @@ Classement des menaces par risque :
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
-### Variable environnemental : utilisation de fichier .env, ne jamais le commiter (donc le mettre dans un .gitignore. **Implémenté** ✅
+### Variable d'environnement  : utilisation de fichier .env, ne jamais le commiter (donc le mettre dans un .gitignore. **Implémenté** ✅
 
 **config** : 
 - Fichier .env contenant DB_USER, DB_PASSWORD, DB_HOST, etc. 
