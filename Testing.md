@@ -34,7 +34,7 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 - Tableau input/ output : Voir dans la section test 
 - couverture des tests : Voir dans la section test
 - liens vers les codes de test : Voir dans la section test
-- étudiant qui à mis en place le système pour les test : Ann-Lore, Antoine, Théo
+- étudiant qui à mis en place le système pour les test : Ann-Lore, Antoine, Théo, Thomas
 
 
 [A indiquer : 
