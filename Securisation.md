@@ -21,6 +21,8 @@ ASPECTS LEGAUX
 ```
 # 1. Analyse de la sécurité
 
+site : https://l2-9.ephec-ti.be
+
 ## 1.1 Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
