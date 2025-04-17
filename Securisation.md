@@ -40,7 +40,7 @@ site : https://l2-9.ephec-ti.be
 
 ### Dans le serveur :
 - les tokens d'identifications aux comptes.
-- le serveur en lui-même (avec les attaque DOS).
+- Le serveur, donc les ports inutilisé, mettre un firewall, fail2ban.
 
 ## 1.2 Risques
 
