@@ -37,6 +37,7 @@ site : https://l2-9.ephec-ti.be
 
 ### Dans la DB : 
 - Les différents comptes à haut privilège (root, etc.)
+- Les tables et données, restreindre l'accès et les actions pour les utilisateurs DB
 
 ### Dans le serveur :
 - les tokens d'identifications aux comptes.
