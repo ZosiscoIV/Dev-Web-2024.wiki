@@ -1,3 +1,25 @@
+# Résumé coaching 9
+```diff
+ANALYSE DE SECURITE
++ Le groupe a effectué et documenté sur le wiki une analyse de sécurité correcte, en identifiant les biens à protéger et en estimant les menaces et les risques associés.
++ Le groupe a identifié des contre-mesures adéquates pour l'ensemble des menaces identifiées.  
++ Le groupe connait et documente les limites de son travail de sécurisation (risques résiduels, …)
++ Le groupe a réfléchi au suivi des aspects sécurité du projet tout au long du cycle de vie du projet
++ Un diagramme de flux de données est attendu
+
+SECURISATION	
++ Le groupe a mis en place les éléments de sécurité demandés dans le cadre du cours. Le groupe justifie et implémente correctement les mesures de sécurité au niveau du serveur (Utilisation https, version à jour / patchée, réflexion sur le hardening du serveur -par ex : pas d’autre port ouvert-, gestion des connexions et sessions, disponibilité, …), au niveau logiciel ( Librairies / Framework utilisés à jour, XSS, SQLi,gestion/stockage des mots de passe, ... ) et de la DB ( Inaccessible de l’extérieur, permissions / rôles définis adéquatement, backup, …)
+
+VALIDATION DE LA SECURITE
++ Les étudiants ont utilisé des outils extérieurs pour valider la sécurisation de leur site, et présentent les résultats sur le wiki
++ Les étudiants ont compris, interprété et pris en compte les retours donnés par les outils extérieurs et corrigé les failles de sécurité éventuellement identifiées
+
+ASPECTS LEGAUX	
++ Le wiki présente les contraintes légales auquel est soumis le site web (notamment RGPD)
++ Le wiki présente ce qui a été mis en place, ou aurait dû être mis en place, pour respecter le prescrit légal (traitement des données, backup, …)
+
+```
+
 # 1. Analyse de la sécurité
 
 **Site :** https://l2-9.ephec-ti.be/
