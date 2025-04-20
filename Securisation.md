@@ -29,7 +29,7 @@ ASPECTS LEGAUX
 ### Dans le code :
 - Les données sensibles (ex : noms d'utilisateur, mots de passe, informations de connexion à la base de données).
 - Les entrées utilisateur doivent être validées afin d'éviter les injections malveillantes.
-- les cookies
+- les cookies notamment ceux liés à l’authentification, doivent être protégés contre le vol et les accès non autorisés (via HttpOnly, Secure, SameSite, etc.).
 
 ### Dans la base de données :
 - Les comptes à haut privilèges (ex : root).
@@ -37,12 +37,12 @@ ASPECTS LEGAUX
 - Les données des clients (mdp, identifiants, etc.).
 
 ### Sur le serveur :
-- Les tokens d'authentification.
-- données confidentiel du client (si on utilise http par exemple)
-- Les points d'entrée au serveur
-- Les certificats et clés privées
-- Les fichiers de configuration
-- Les logs
+- Tokens d’authentification : doivent être stockés de manière sécurisée et invalidés régulièrement.
+- Données confidentielles : ne doivent jamais transiter en clair (protection via HTTPS).
+- Points d’entrée du serveur : à sécuriser (firewall, ports fermés, services inutiles désactivés).
+- Certificats SSL et clés privées : à stocker en local avec des permissions restreintes.
+- Fichiers de configuration : .env, config.js, etc., doivent être exclus du dépôt et bien protégés.
+- Logs : doivent être sécurisés et surveillés, sans stocker d'informations critiques (ex : mots de passe).
 
 ## 1.2 Risques
 
@@ -60,40 +60,77 @@ ASPECTS LEGAUX
 - **Impact :** élevé (vol de données utilisateur).
 - **Risque :** élevé.
 
+#### Cookies :
+- **Menace :** vol ou manipulation de cookies.
+- **Probabilité :** moyenne.
+- **Impact :** élevé (vol d’identité, usurpation de session).
+- **Risque :** élevé.
+
 ### Base de données :
-- **Menace :** Injections SQL.
-- **Probabilité :** élevée.
+
+#### données de paiement
+- **Menace :** interception ou vol de données bancaires.
+- **Probabilité :** moyenne.
+- **Impact :** Très élevé (responsabilité légale, perte de confiance).
+- **Risque :** élevé.
+
+#### Accès non autorisé
+- **Menace :** compromission d’un compte avec privilèges élevés (ex. root).
+- **Probabilité :** moyenne.
 - **Impact :** très élevé (vol ou suppression de données).
-- **Risque :** très élevé.
+- **Risque :** élevé.
+
 
 ### Serveur :
-- **Menace :** transmission de données sensibles via HTTP.
+#### HTTP non sécurisé
+- **Menace :** transmission de données sensibles sans chiffrement.
 - **Probabilité :** élevée.
 - **Impact :** élevé (usurpation d'identité, vol de données).
+- **Risque :** élevé.
+
+#### Ports ouverts / services inutiles
+- **Menace :** attaques par force brute, scans de ports, exploitation de services exposés.
+- **Probabilité :** moyenne.
+- **Impact :** élevé.
+- **Risque :** élevé.
+
+#### Fichiers de configuration exposés
+- **Menace :** accès à des fichiers .env, config.js, etc.
+- **Probabilité :** moyenne.
+- **Impact :** très élevé (exposition d’identifiants, mots de passe).
+- **Risque :** élevé.
+
+#### Logs non protégés
+- **Menace :** fuite d’informations sensibles via les fichiers de log.
+- **Probabilité :** moyenne.
+- **Impact :** élevé 
 - **Risque :** élevé.
 
 #### Classement des risques :
 - **S Tier :** Injections SQL
 - **A Tier :** XSS, fuite de variables, HTTP non sécurisé
+- **B Tier :** Vol de cookies, ports ouverts
+
 
 ## 1.3 Contre-mesures
 
 ### Variables d'environnement
-- **Contre-mesure :** Fichier `.env` + ajout au `.gitignore`.
+- **Contre-mesure :** Utilisation d’un fichier .env pour stocker les informations sensibles
 - **Implémenté :** ✅
-- **Configuration :** les données sensibles sont accédées via `process.env`.
+- **Configuration :** Fichier `.env` + ajout au `.gitignore`. Et les données sensibles sont accédées via `process.env`.
 
 ### Injections SQL
 - **Contre-mesure :** Requêtes paramétrées.
 - **Implémenté :** ✅
 
 ### XSS (Cross-site scripting)
-- **Contre-mesure :** DOMPurify pour nettoyer les entrées utilisateur.
+- **Contre-mesure :** Nettoyage systématique des entrées utilisateur avec par exemple DOMPurify.
 - **Implémenté :** Partiellement ✉️
 
 ### Authentification / HTTP
 - **Contre-mesure :** Utilisation de JWT + HTTPS (front).
-- **Implémenté :** En cours ✉️
+- **Implémenté :** ✅
+
 
 ## 1.4 Suivi de la sécurisation
 
