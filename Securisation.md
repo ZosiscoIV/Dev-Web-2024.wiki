@@ -5,16 +5,22 @@
 ## 1.1 Biens à protéger
 
 ### Dans le code :
-- Les données sensibles (ex : noms d'utilisateur, mots de passe, informations de connexion à la base de données) ne doivent jamais apparaître en clair dans le code.
+- Les données sensibles (ex : noms d'utilisateur, mots de passe, informations de connexion à la base de données).
 - Les entrées utilisateur doivent être validées afin d'éviter les injections malveillantes.
+- les cookies
 
 ### Dans la base de données :
-- Les comptes à privilèges élevés (ex : root).
-- Les tables et les données sensibles des utilisateurs doivent être accessibles uniquement aux utilisateurs autorisés avec des droits limités.
+- Les comptes à haut privilèges (ex : root).
+- Les données de payement
+- Les données des clients (mdp, identifiants, etc.).
 
 ### Sur le serveur :
 - Les tokens d'authentification.
-- Le serveur lui-même (protection contre les attaques DOS, fermeture des ports non utilisés, mise en place de firewall et fail2ban).
+- données confidentiel du client (si on utilise http par exemple)
+- Les points d'entrée au serveur
+- Les certificats et clés privées
+- Les fichiers de configuration
+- Les logs
 
 ## 1.2 Risques
 
