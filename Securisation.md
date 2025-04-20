@@ -124,12 +124,32 @@ ASPECTS LEGAUX
 - **Implémenté :** ✅
 
 ### XSS (Cross-site scripting)
-- **Contre-mesure :** Nettoyage systématique des entrées utilisateur avec par exemple DOMPurify.
+- **Contre-mesure :** Nettoyage systématique des entrées utilisateur avec par exemple DOMPurify. 
 - **Implémenté :** Partiellement ✉️
 
-### Authentification / HTTP
-- **Contre-mesure :** Utilisation de JWT + HTTPS (front).
+### HTTP / Transimission de données
+- **Contre-mesure :** Utilisation systématique du HTTPS via un certificat SSL valide (Let's Encrypt). Avec la redirection automatique HTTP => HTTPS
 - **Implémenté :** ✅
+
+### Cookies & sessions
+- **Contre-mesure :** Cookies marqués HttpOnly + Secure + SameSite=strict. + Stockage uniquement des tokens nécessaires, avec durée de vie limitée.
+- **Implémenté :**  NON
+- configuration 
+
+### Authentification
+- **Contre-mesure :** Authentification via JWT (JSON Web Tokens).
+- **Implémenté :** Partiellement ✉️
+- Configuration : 
+
+### Configuration serveur
+- **Contre-mesure :** Ports inutiles fermés + Firewall iptable + fail2Ban
+- **Implémenté :** ✅
+- Configuration : tout ce qu'on à fait au TP03
+
+###  Logs & fichiers sensibles
+- **Contre-mesure :** Aucun mot de passe ni token stocké dans les logs.
+- **Implémenté :** ✅
+- Configuration : 
 
 
 ## 1.4 Suivi de la sécurisation
@@ -145,8 +165,11 @@ ASPECTS LEGAUX
 
 # 2. Sécurisation mise en place
 
-- Fichier `.env` pour stocker les variables sensibles ✅
+### Code : 
+- Fichier `.env` pour stocker les variables sensibles (et mis dans .gitignore) ✅
 - DOMPurify pour contrer les XSS ✅
+- Utilisation de requêtes paramétrées pour prévenir les injections SQL ✅
+- Cookies protégés avec les flags HttpOnly, Secure, SameSite ✅
 
 ### Base de données :
 - Utilisateur DB avec droits limités (pas de root) ✅
