@@ -91,18 +91,21 @@ Les fichiers sont dans frontend/app/inventaire/components, hooks et frontend/cyp
 
 ## 4.2 Etudiant 2 /Théo Cahuzac
 Bilan personnel :  
-Pour l'instant voici un aperçu de mes tests unitaires sur le fichiers avec mon US principale (US-301-recherche de produits avec barre de recherche) + test sur le Header de la page principale.
-Il y à 10 test au total, tous sont passées, le test coverage est convenable même si il y à quelques lignes a revoir.
+Mise en place de tests unitaires et test d'intégration.
+Les 2 types de test sont assez simple mais fonctionne pour vérifier le bon fonctionnement du code.
+
+Les test d'intégration portent sur Header.tsx et SearchResults.tsx alors que les test unitaires portent sur une fonction de SearchResults.tsx que j'ai amener vers un autre fichier du nom de filterProducts.tsx
 
 _[Lien vers le code de test produit par l'étudiant]_
 
 - [SearchResults.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/site_version1/frontend/app/main/components/SearchResults.test.tsx)
 - [Header.test.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/site_version1/frontend/app/main/components/Header.test.tsx)
-
+- [filterProducts.tsx](https://github.com/ZosiscoIV/Dev-Web-2024/blob/site_version1/frontend/app/main/components/filterProducts.test.tsx)
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-![Capture d'écran 2025-04-15 104101](https://github.com/user-attachments/assets/421d965b-0523-4088-9a6a-86aeb17bc4a1)
+![Capture d'écran 2025-04-21 153343](https://github.com/user-attachments/assets/eac6bbe7-9e75-4287-9ba0-0eefa0339dbb)
+
 
 
 ## 4.3 Etudiant 3 / Antoine Bontems
