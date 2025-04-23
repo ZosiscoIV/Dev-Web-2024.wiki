@@ -134,7 +134,7 @@ Bilan personnel : Les tests permettent de valider toutes les actions limites de 
 
 Bilan personnel :
 
-J’ai couvert 12 tests pour atteindre 95 % de couverture, en m’appuyant sur des tableaux d’entrées/sorties pour formaliser la logique et garantir la robustesse des handlers. Le mock de useRouter().push isole entièrement le composant, permettant de tester uniquement la gestion de la soumission sans dépendre de l’infrastructure Next.js, ce qui rend nos tests unitaires ultra-rapides, stables et faciles à déboguer. Cette approche clarifie la séparation entre validation client et gestion des réponses serveur et renforce la maintenabilité de la suite, à la différence des tests d’intégration qui visent la chaîne complète (routeur réel, serveur, base de données, etc.).
+J’ai couvert 12 tests pour atteindre 95 % de couverture. Le mock de useRouter().push isole entièrement le composant, permettant de tester uniquement la gestion de la soumission sans dépendre de l’infrastructure Next.js, ce qui rend nos tests unitaires ultra-rapides, stables et faciles à déboguer. Cette approche clarifie la séparation entre validation client et gestion des réponses serveur et renforce la maintenabilité de la suite, à la différence des tests d’intégration qui visent la chaîne complète (routeur réel, serveur, base de données, etc.).
 
 https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/frontend/app/register/page.test.tsx
 
