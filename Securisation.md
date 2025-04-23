@@ -22,7 +22,7 @@ ASPECTS LEGAUX
 
 # 1. Analyse de la sécurité
 
-**Site :** https://l2-9.ephec-ti.be/
+**Site :** https://www.l2-9.ephec-ti.be/
 
 ## 1.1 Biens à protéger
 
@@ -162,6 +162,10 @@ ASPECTS LEGAUX
 
 ## 1.5 Diagramme de flux de données
 *(à intégrer graphiquement ici ou sur le Wiki)*
+
+---
+![yg2rq1sa](https://github.com/user-attachments/assets/4455d41b-277d-4903-8d32-3fe626e3ccf8)
+---
 
 # 2. Sécurisation mise en place
 
