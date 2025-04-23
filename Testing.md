@@ -134,9 +134,12 @@ Bilan personnel : Les tests permettent de valider toutes les actions limites de 
 
 Bilan personnel :
 
-https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/backend/authController.test.js
+J’ai couvert 12 tests pour atteindre 95 % de couverture, en m’appuyant sur des tableaux d’entrées/sorties pour formaliser la logique et garantir la robustesse des handlers. Le mock de useRouter().push isole entièrement le composant, permettant de tester uniquement la gestion de la soumission sans dépendre de l’infrastructure Next.js, ce qui rend nos tests unitaires ultra-rapides, stables et faciles à déboguer. Cette approche clarifie la séparation entre validation client et gestion des réponses serveur et renforce la maintenabilité de la suite, à la différence des tests d’intégration qui visent la chaîne complète (routeur réel, serveur, base de données, etc.).
+
+https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/frontend/app/register/page.test.tsx
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-![Screenshot 2025-04-17 013936](https://github.com/user-attachments/assets/f1efa306-b983-4344-830e-1127293ac6e3)
+![Screenshot 2025-04-24 012926](https://github.com/user-attachments/assets/f8d69071-8185-4a2e-bead-5c053cdafe85)
+
 
