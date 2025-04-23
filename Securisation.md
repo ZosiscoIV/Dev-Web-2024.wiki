@@ -185,10 +185,6 @@ ASPECTS LEGAUX
 # 3. Validation de la sécurité
 
 - Outil utilisé : **OWASP ZAP** pour effectuer des scans de sécurité.
-=> 
----
-![Capture d'écran 2025-04-23 170236](https://github.com/user-attachments/assets/ebe762a8-e6ed-425a-9215-af6ab48beabf)
----
 - CSP Evaluator
 => Il faut encore changer le script-src mais on a quelques soucis pour l'instant
 ---
