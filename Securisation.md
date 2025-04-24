@@ -190,10 +190,7 @@ ASPECTS LEGAUX
 
 - Outil utilisé : **OWASP ZAP** pour effectuer des scans de sécurité.
 - CSP Evaluator
-=> Il faut encore changer le script-src mais on a quelques soucis pour l'instant
----
-![Capture d'écran 2025-04-23 170510](https://github.com/user-attachments/assets/34d6d6f2-f40c-4177-a5ba-900a7f5c0f21)
----
+=> Il faut encore changer le script-src mais on a quelques soucis pour l’instant
 
 - Possibilité d'un test par un camarade (Robin).
 
