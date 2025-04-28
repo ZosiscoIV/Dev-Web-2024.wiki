@@ -125,7 +125,7 @@ ASPECTS LEGAUX
 
 ### XSS (Cross-site scripting)
 - **Contre-mesure :** Nettoyage systématique des entrées utilisateur avec par exemple DOMPurify. 
-- **Implémenté :** Partiellement ✉️
+- **Implémenté :** Partiellement ✅
 
 ### HTTP / Transimission de données
 - **Contre-mesure :** Utilisation systématique du HTTPS via un certificat SSL valide (Let's Encrypt). Avec la redirection automatique HTTP => HTTPS
@@ -138,7 +138,7 @@ ASPECTS LEGAUX
 
 ### Authentification
 - **Contre-mesure :** Authentification via JWT (JSON Web Tokens).
-- **Implémenté :** Partiellement ✉️
+- **Implémenté :** ✅
 - Configuration : 
 
 ### Configuration serveur
@@ -184,7 +184,7 @@ ASPECTS LEGAUX
 ### Serveur :
 - HTTPS activé ✅ (Théo)
 - Authentification via JWT ✅ (Thomas)
-- Content-Security-Policy (Théo)
+- Content-Security-Policy ✅ (Théo)
 
 # 3. Validation de la sécurité
 
