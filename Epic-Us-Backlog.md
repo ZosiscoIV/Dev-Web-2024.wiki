@@ -424,123 +424,167 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 - **Priorité :** Haute
 
 ---
-Thomas Girboux
-### US-401 - Création d'un compte
+# US-401 – Création d’un compte  
+**Épic :** Gestion des comptes  
+**Code :** US-019  
+**Importance :** Haute  
+**En tant que** Utilisateur·ice final·e  
+**Je veux** créer un compte avec email et mot de passe  
+**Afin de** contrôler mon accès à la plateforme et mes données personnelles  
 
-Épic: Gestion des comptes
-Code US: US-019
-Importance: Haute
-En tant que: Utilisateur final
-Il faut: Créer ou supprimer un compte avec email et mot de passe
-Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
+### Description  
+- Formulaire d’inscription :  
+  - Email  
+  - Mot de passe  
 
-Description:
+- Validation client & serveur  
 
-Création : Formulaire d’inscription avec validation des données.
+### Critères d’acceptation  
+1. **Email**  
+   - Unicité garantie (pas d’email en double).  
+2. **Mot de passe**  
+   - ≥ 8 caractères  
+   - ≥ 1 majuscule et 1 chiffre  
+3. **Session**  
+   - Génération d’un JWT à l’inscription  
+   - JWT renvoyé dans la réponse (ou via cookie sécurisé)  
+4. **UX**  
+   - Messages d’erreur clairs et contextualisés  
+   - Possibilité future d’ajouter SSO / MFA  
 
-Critères d’acceptation:
+### Tâches techniques  
+- **API** `POST /register` : hash du mot de passe & création user  
+- Validation des données d’entrée  
+- Génération & configuration du JWT  
+- Tests unitaires & d’intégration  
 
-Email unique et valide requis pour la création.
+---
 
-Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
+# US-402 – Connexion  
+**Épic :** Gestion des comptes  
+**Code :** US-020  
+**Importance :** Haute  
 
-Tâches techniques:
+**En tant que** Utilisateur·ice  
+**Je veux** me connecter avec mon email et mon mot de passe  
+**Afin de** accéder à mon espace personnalisé  
 
-API /register (POST) pour la création.
+### Description  
+- Formulaire de login :  
+  - Email  
+  - Mot de passe  
 
-### US-402 - Gestion des comptes
-En tant que utilisateur, je souhaite créer un compte afin de pouvoir enregistrer mes informations et mes préférences.
-<br>Valeur pour le client : Accès personnalisé et sauvegarde des préférences.
-<br>Description :
-* Permettre à l'utilisateur de remplir un formulaire avec son email, son mot de passe, et son nom.
-* Valider l'email et le mot de passe selon des règles prédéfinies.
-* Sauvegarder les informations de l'utilisateur dans une base de données sécurisée.
-<br>
+- Vérification des identifiants côté serveur  
 
-Critères d’acceptation :
-* Les champs email et mot de passe sont obligatoires.
-* Un email de confirmation est envoyé après l'inscription.
-* L’utilisateur ne peut pas s’inscrire avec un email déjà utilisé.
-<br>
+### Critères d’acceptation  
+1. **Champs obligatoires** : email + mot de passe  
+2. **Vérification**  
+   - Email confirmé et mot de passe correct  
+3. **Session**  
+   - Génération d’un JWT valide  
+   - Redirection automatique vers le dashboard  
+4. **Sécurité**  
+   - Limitation des tentatives (anti-brute‑force)  
+   - Middleware de protection des routes privées  
 
-Tâches techniques :
-* Créer une API pour l'inscription et la validation des comptes.
-* Ajouter une interface utilisateur pour le formulaire d'inscription.
-* Configurer un service d'envoi d'email pour les confirmations.
+### Tâches techniques  
+- **API** `POST /login` : authentification & JWT  
+- Middleware d’authentification JWT  
+- UI : gestion des erreurs & feedback utilisateur  
+- Tests fonctionnels  
 
-### US-403 - Connexion et déconnexion
-Épic: Gestion des comptes
-Code US: US-021
-Importance: Haute
-En tant que: Utilisateur final
-Il faut: Me connecter/déconnecter avec mon email et mot de passe
-Afin de: Accéder à mon compte en toute sécurité.
-<br>
-Description:
+---
 
-* Formulaire de connexion avec gestion de session JWT.
+# US-403 – Déconnexion  
+**Épic :** Gestion des comptes  
+**Code :** US-021  
+**Importance :** Haute  
 
-* Bouton de déconnexion dans le menu utilisateur.
-<br>
-Critères d’acceptation:
+**En tant que** Utilisateur·ice final·e  
+**Je veux** me déconnecter  
+**Afin de** sécuriser mon accès et éviter l’usage non autorisé de mon compte  
 
-* Redirection vers le dashboard après connexion.
+### Description  
+- Bouton “Déconnexion” dans le menu utilisateur  
+- Appel serveur pour invalider la session  
 
-* Destruction du token JWT après déconnexion.
-<br>
-Tâches techniques:
+### Critères d’acceptation  
+1. **Action**  
+   - `POST /logout` déclenché au clic  
+2. **Session**  
+   - Destruction du JWT côté client  
+   - (Optionnel) Blacklist du token côté serveur  
+3. **Redirection**  
+   - Retour à la page de login ou d’accueil  
 
-* Middleware de vérification de session.
-### US-404 - Rechargement du solde
-Épic: Gestion financière
-Code US: US-022
-Importance: Haute
-En tant que: Utilisateur final
-Il faut: Ajouter de l’argent à mon compte via carte bancaire
-Afin de: Acheter des produits/services sur la plateforme.
-<br>
-Description:
+### Tâches techniques  
+- **API** `POST /logout`  
+- UI : bouton & feedback (toast, spinner)  
+- Tests de bout-en‑bout  
 
-* Interface de paiement sécurisée (Stripe).
+---
 
-* Mise à jour instantanée du solde.
-<br>
-Critères d’acceptation:
+# US-404 – Rechargement du solde (fictif)  
+**Épic :** Gestion financière  
+**Code :** US-022  
+**Importance :** Haute  
 
-* Prise en charge des cartes Visa/Mastercard.
+**En tant que** Utilisateur·ice final·e  
+**Je veux** ajouter un solde fictif à mon compte  
+**Afin de** tester mes achats sans transactions réelles  
 
-* Confirmation par email après rechargement.
-<br>
-Tâches techniques:
+### Description  
+- Interface de recharge de solde factice  
+- Mise à jour immédiate du champ `balance` en base  
 
-* Intégration de l’API.
+### Critères d’acceptation  
+1. **Montant**  
+   - Saisie d’un montant positif (≥ 1)  
+2. **Solde fictif**  
+   - Initialisé à 0 à la création du compte  
+   - Mise à jour instantanée après validation  
+3. **Confirmation**  
+   - Message de succès affiché à l’écran  
+   - Enregistrement d’un log de “transaction” fictive  
 
-* Endpoint /add-balance (POST).
-###  US-405 - Paiement sécurisé
-Épic: Gestion financière
-Code US: US-023
-Importance: Haute
-En tant que: Utilisateur final
-Il faut: Payer mes commandes avec le solde de mon compte
-Afin de: Finaliser mes achats rapidement.
-<br>
-Description:
+### Tâches techniques  
+- **API** `POST /add-balance-fake` : reçoit `amount`  
+- Mise à jour de `tbUsers.balance`  
+- UI : formulaire & feedback utilisateur  
+- Tests unitaires & logs  
 
-* Sélection du mode de paiement "Solde du compte" au checkout.
+---
 
-* Génération d’un reçu PDF après transaction.
-<br>
-Critères d’acceptation:
+# US-405 – Paiement sécurisé  
+**Épic :** Gestion financière  
+**Code :** US-023  
+**Importance :** Haute  
 
-* Vérification du solde avant validation.
+**En tant que** Utilisateur·ice final·e  
+**Je veux** payer mes commandes avec mon solde interne  
+**Afin de** finaliser mes achats rapidement  
 
-* Historique des transactions accessible dans le profil.
-<br>
+### Description  
+- Option “Solde du compte” au moment du checkout  
+- Génération et envoi d’un reçu PDF  
 
-Tâches techniques:
+### Critères d’acceptation  
+1. **Vérification de solde**  
+   - `balance ≥ total_commande`  
+2. **Création de la commande**  
+   - Insertion dans `tbCommandes` :  
+     - `user_id`, `date`, `total`, `status = 'PAID'`, `payment_method = 'BALANCE'`  
+3. **Mise à jour du solde**  
+   - Débit du montant dans `tbUsers.balance`  ou colonne similaire
+4. **Reçu PDF**  
+   - Génération dynamique (bibliothèque dédiée)  
+   - Envoi du reçu par email ou lien sécurisé  
 
-* API /process-payment (POST).
-
+### Tâches techniques  
+- **API** `POST /process-payment` : corps `{ cart_id | total_amount, use_balance: true }`  
+- Service de génération de PDF  
+- Email automatique avec pièce jointe ou URL  
+- Tests end‑to‑end (paiement réussi, solde insuffisant)  
 ---
 
 ### US-?0? - Gestion du panier
