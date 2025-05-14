@@ -115,37 +115,39 @@ Tâches techniques :
 
 ---
 
-US-401 – Création d’un compte
-Épic : Gestion des comptes
-Importance : Haute
-En tant que Utilisateur·ice final·e
-Je veux créer un compte avec email et mot de passe
-Afin de contrôler mon accès à la plateforme et mes données personnelles
+## US-401 – Création d’un compte  
+**Épic :** Gestion des comptes  
+**Importance :** Haute  
+**En tant que** Utilisateur·ice final·e  
+**Je veux** créer un compte avec email et mot de passe  
+**Afin de** contrôler mon accès à la plateforme et mes données personnelles  
 
-Description
-Formulaire d’inscription :
+### Description  
+- Formulaire d’inscription :  
+  - Email  
+  - Mot de passe  
 
-Email
-Mot de passe
-Validation client & serveur
+- Validation client & serveur  
 
-Critères d’acceptation
-Email
-Unicité garantie (pas d’email en double).
-Mot de passe
-≥ 8 caractères
-≥ 1 majuscule et 1 chiffre
-Session
-Génération d’un JWT à l’inscription
-JWT renvoyé dans la réponse (ou via cookie sécurisé)
-UX
-Messages d’erreur clairs et contextualisés
-Possibilité future d’ajouter SSO / MFA
-Tâches techniques
-API POST /register : hash du mot de passe & création user
-Validation des données d’entrée
-Génération & configuration du JWT
-Tests unitaires & d’intégration
+### Critères d’acceptation  
+1. **Email**  
+   - Unicité garantie (pas d’email en double).  
+2. **Mot de passe**  
+   - ≥ 8 caractères  
+   - ≥ 1 majuscule et 1 chiffre  
+3. **Session**  
+   - Génération d’un JWT à l’inscription  
+   - JWT renvoyé dans la réponse (ou via cookie sécurisé)  
+4. **UX**  
+   - Messages d’erreur clairs et contextualisés  
+   - Possibilité future d’ajouter SSO / MFA  
+
+### Tâches techniques  
+- **API** `POST /register` : hash du mot de passe & création user  
+- Validation des données d’entrée  
+- Génération & configuration du JWT  
+- Tests unitaires & d’intégration  
+
 ---
 
 
