@@ -26,20 +26,19 @@
 
 ## EPIC-001 - Gestion du stock
 ### Description
-Cette fonctionnalité permet au gérant de gérer les produits disponibles dans le magasin et d’obtenir une vision claire de l’état des articles en temps réel. Il pourra ajouter de nouveaux produits, en supprimer ou les marquer comme hors stock. Des alertes seront envoyées lorsque la quantité est inférieure à un seuil (5 pièces) ou si le stock est insuffisant par rapport à une commande d’un client.
+Cette fonctionnalité permet au gérant de gérer les produits disponibles dans le magasin et d’obtenir une vision claire de l’état des articles en temps réel. Il pourra ajouter de nouveaux produits, en supprimer ou les marquer comme hors stock. Des alertes seront envoyées lorsque la quantité est inférieure à un seuil (5 pièces).
 ### Objectifs
 * Permettre au gérant d’accéder rapidement à une liste complète du stock 
-* Offrir la possibilité d’ajouter, modifier et supprimer un produit
-* Gérer les statuts des produits (en stock, hors stock)
+* Offrir la possibilité d’ajouter, modifier et rendre indisponible un produit
+* Gérer les statuts des produits (en stock, faible stock, hors stock)
 * Afficher la date de réapprovisionnement prévue des produits hors stock
 * Émettre une alerte automatique lorsque le stock atteint un seuil (5 pièces)
-* Alerter le gérant lorsqu’un produit est en rupture de stock au moment d’une commande.
 ### Critères d’acceptation :
 * Le gérant peut consulter la liste des produits en stock en un clic
-* Un produit peut être ajouté, modifié, supprimé ou mis hors stock via une interface dédiée
+* Un produit peut être ajouté, modifié, indisponible ou mis hors stock via une interface dédiée
 * Les produits hors stock sont clairement identifiables
-* Une notification est envoyée lorsque le stock atteint 5 unités ou devient insuffisant pour une commande
-* Une date de réapprovisionnement peut être ajoutée pour chaque produit hors stock
+* Une notification est envoyée lorsque le stock atteint 5 unités 
+* Une date de réapprovisionnement, de fin de mise en vente peut être ajoutée pour chaque produit
 ### Maquette : 
 ![image](https://github.com/user-attachments/assets/f818e0db-6d8a-42b0-ad04-d15237a98029)
 ![image](https://github.com/user-attachments/assets/ebd483f1-d02d-4d5f-8430-512107a2dcb5)
@@ -135,14 +134,14 @@ L'enjeu est d'offrir une expérience utilisateur fluide et sécurisée qui encou
 # 3. User Stories
 
 ### US-101- Lister les produits en stock
-En tant que gérant, je veux voir la liste complète des produits disponibles, leur quantité actuelle, leur prix et leur statut (en stock/hors stock), afin de mieux gérer l’état de mon inventaire et d’anticiper les commandes.
+En tant que gérant, je veux voir la liste complète des produits disponibles, leur quantité actuelle, leur prix et leur statut (en stock, faible stock ou hors stock), afin de mieux gérer l’état de mon inventaire et d’anticiper les commandes.
 
 **Description :**
 
-Cette fonctionnalité affichera une liste des produits disponibles dans le stock avec leur nom, quantité actuelle, prix et statut. Un tri sera possible sur le nom et un filtre sur la catégorie ou le statut.
+Cette fonctionnalité affichera une liste des produits disponibles dans le stock avec leur nom, quantité actuelle, prix et statut. Les produits seront triés sur le nom et un filtre sera disponible sur la catégorie ou le statut.
 
 **Critères d’acceptation :** 
-* Une interface affiche tous les produits avec leur nom, quantité, prix et statut
+* Une interface affiche tous les produits avec leur nom, quantité, prix, statut, date de début de commerce, date de livraison et date de fin de commerce
 * Les produits hors stock sont clairement signalés
 * Possibilité de filtrer par catégorie ou statut
 
@@ -163,14 +162,16 @@ En tant que gérant, je veux pouvoir ajouter un produit à mon stock avec son no
 Le gérant pourra renseigner le nom du produit, sa quantité initiale et son statut pour l’ajouter. Une validation empêchera l’ajout d’un produit sans nom ou sans quantité définie.
 
 **Critères d’acceptation :**
-* Un formulaire permet d’entrer le nom, la quantité, le prix et le statut du produit
+* Un formulaire permet d’entrer le nom, la quantité (par défaut 0), le prix, la taxe (par défaut 0) et les différentes dates (début de commerce - obligatoire, livraison, fin de commerce) du produit
 * Le produit ajouté apparaît dans la liste des stocks
-* Une vérification empêche d’ajouter un produit sans nom ou quantité
+* Une vérification empêche d’ajouter un produit sans données sauf pour la date de livraison et date de fin de commerce
+*Un popup demande la confirmation avant de créer le produit
 
 **Priorité :** Elevée
 
 **Tâches techniques :**
 * Créer un formulaire avec validation
+* Créer un popup de confimation
 * Enregistrer le produit dans la base de données
 
 ---
@@ -182,7 +183,8 @@ En tant que gérant, je veux être averti lorsque la quantité d’un produit es
 Lorsqu’un produit atteint le seuil de 5 unités, une notification visuelle apparaîtra pour alerter le gérant.
 
 **Critères d’acceptation :** 
-* Une notification s’affiche dès qu’un produit passe sous 5 unités
+* Une notification s’affiche au chargement de la page dès qu’un produit passe sous 5 unités
+* Une cloche de notification reste en alerte tant qu'il y a des produits sous le seuil et permet d'aller vers le faible stock
 
 **Priorité :** Elevée
 
@@ -204,73 +206,44 @@ Le gérant doit pouvoir modifier un produit via un bouton dédié. Une confirmat
 **Priorité :** Moyenne
 
 **Tâches techniques :**
-* Ajouter une fonction de suppression
-* Implémenter une confirmation avant suppression
+* Ajouter une fonction de modification
+* Implémenter une confirmation avant modification
 
 
 ---
 
-### US-105 – Supprimer un produit du stock
-En tant que gérant, je veux supprimer un produit définitivement de l’inventaire, afin de garder uniquement les produits disponibles sur le marché.
+### US-105 – Rendre un produit indisponible
+En tant que gérant, je veux qu'un produit puisse être indisponible à la vente, afin de garder uniquement les produits disponibles sur le marché.
 
 **Description :**
  
-Le gérant doit pouvoir supprimer un produit via un bouton dédié. Une confirmation est requise pour éviter les erreurs.
+Le gérant doit pouvoir changer la disponibilité d'un produit via une case dédiée.
 
 **Critères d’acceptation :**
-* Un bouton "Supprimer" est visible pour chaque produit
-* Une confirmation est demandée avant suppression
-* Le produit supprimé n’apparaît plus dans la liste
+* Un case à décocher est visible pour chaque produit afin de le rendre indisponible
+* Le produit apparaît toujours dans la liste mais plus aucune manipulation est possible sur lui-même
+* Le produit n'apparait plus pour les utilisateurs
 
 **Priorité :** Moyenne
 
 **Tâches techniques :**
-* Ajouter une fonction de suppression en base de données
-* Implémenter une confirmation avant suppression
+* Ajouter une fonction de disponibilité de produit
 
 
 ---
 
-### US-106 – Changer l'état d'un produit
-En tant que gérant, je veux pouvoir marquer un produit comme hors stock, afin de suivre les articles temporairement indisponibles.
+### US-106 – Afficher la date de réapprovisionnement
+En tant que gérant, je veux indiquer une date de réapprovisionnement prévue pour un produit, afin de planifier mes commandes et d’informer le client.
 
 **Description :** 
-Cette fonctionnalité permettra de modifier l’état d’un produit et de le mettre temporairement hors stock.
-
-**Critères d’acceptation :**
-* Un bouton "En stock" est disponible pour chaque produit
-* Un produit hors stock est affiché en rouge et ne peut pas être commandé
-
-**Priorité :** Moyenne
-
-
----
-
-### US-107 – Afficher la date de réapprovisionnement
-En tant que gérant, je veux indiquer une date de réapprovisionnement prévue pour un produit hors stock, afin de planifier mes commandes et d’informer le client.
-
-**Description :** 
-Un champ permettra d’entrer ou de modifier la date de réapprovisionnement pour un produit hors stock.
+Un champ permettra d’entrer la date de réapprovisionnement pour un produit hors stock.
 
 **Critères d’acceptation :** 
-* Une date de réapprovisionnement peut être enregistrée et modifiée
+* Une date de réapprovisionnement peut être enregistrée via un bouton dédié
+* Une date de réapprovisionnement peut être modifiée via le bouton de modification
 
 **Priorité :** Moyenne
 
-
----
-
-### US-108 – Alerter l’utilisateur lors d'un problème
-En tant qu'utilisateur, je veux être averti si la quantité demandée d’un produit est insuffisante, afin d’ajuster mes besoins ou de planifier une alternative ou si il y a tout autre problème.
-
-**Description :**
-Lorsqu’un utilisateur tente de commander une quantité supérieure à celle disponible en stock, une alerte s’affichera et il pourra ajuster la quantité.
-
-**Critères d’acceptation :**
-* Lorsqu’un client sélectionne une quantité trop élevée, une alerte s’affiche.
-* Lorsqu'un client a un problème quelconque, une alerte s'affiche.
-
-**Priorité :** Moyenne
 
 ---
 
