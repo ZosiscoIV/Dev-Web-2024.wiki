@@ -115,30 +115,37 @@ Tâches techniques :
 
 ---
 
-Thomas Girboux
-### US-401 - Création d'un compte
+US-401 – Création d’un compte
+Épic : Gestion des comptes
+Importance : Haute
+En tant que Utilisateur·ice final·e
+Je veux créer un compte avec email et mot de passe
+Afin de contrôler mon accès à la plateforme et mes données personnelles
 
-Épic: Gestion des comptes
-Code US: US-019
-Importance: Haute
-En tant que: Utilisateur final
-Il faut: Créer ou supprimer un compte avec email et mot de passe
-Afin de: Contrôler mon accès à la plateforme et mes données personnelles.
+Description
+Formulaire d’inscription :
 
-Description:
+Email
+Mot de passe
+Validation client & serveur
 
-Création : Formulaire d’inscription avec validation des données.
-
-Critères d’acceptation:
-
-Email unique et valide requis pour la création.
-
-Mot de passe sécurisé (8 caractères, 1 majuscule, 1 chiffre).
-
-Tâches techniques:
-
-API /register (POST) pour la création.
-
+Critères d’acceptation
+Email
+Unicité garantie (pas d’email en double).
+Mot de passe
+≥ 8 caractères
+≥ 1 majuscule et 1 chiffre
+Session
+Génération d’un JWT à l’inscription
+JWT renvoyé dans la réponse (ou via cookie sécurisé)
+UX
+Messages d’erreur clairs et contextualisés
+Possibilité future d’ajouter SSO / MFA
+Tâches techniques
+API POST /register : hash du mot de passe & création user
+Validation des données d’entrée
+Génération & configuration du JWT
+Tests unitaires & d’intégration
 ---
 
 
