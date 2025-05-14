@@ -424,9 +424,8 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 - **Priorité :** Haute
 
 ---
-# US-401 – Création d’un compte  
+## US-401 – Création d’un compte  
 **Épic :** Gestion des comptes  
-**Code :** US-019  
 **Importance :** Haute  
 **En tant que** Utilisateur·ice final·e  
 **Je veux** créer un compte avec email et mot de passe  
@@ -460,9 +459,8 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 
 ---
 
-# US-402 – Connexion  
+## US-402 – Connexion  
 **Épic :** Gestion des comptes  
-**Code :** US-020  
 **Importance :** Haute  
 
 **En tant que** Utilisateur·ice  
@@ -495,9 +493,8 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 
 ---
 
-# US-403 – Déconnexion  
+## US-403 – Déconnexion  
 **Épic :** Gestion des comptes  
-**Code :** US-021  
 **Importance :** Haute  
 
 **En tant que** Utilisateur·ice final·e  
@@ -524,9 +521,8 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 
 ---
 
-# US-404 – Rechargement du solde (fictif)  
+## US-404 – Rechargement du solde (fictif)  
 **Épic :** Gestion financière  
-**Code :** US-022  
 **Importance :** Haute  
 
 **En tant que** Utilisateur·ice final·e  
@@ -555,9 +551,8 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 
 ---
 
-# US-405 – Paiement sécurisé  
+## US-405 – Paiement sécurisé  
 **Épic :** Gestion financière  
-**Code :** US-023  
 **Importance :** Haute  
 
 **En tant que** Utilisateur·ice final·e  
