@@ -134,12 +134,12 @@ Bilan personnel : Les tests permettent de valider toutes les actions limites de 
 
 Bilan personnel :
 
-J’ai couvert 12 tests pour atteindre 95 % de couverture. Le mock de useRouter().push isole entièrement le composant, permettant de tester uniquement la gestion de la soumission sans dépendre de l’infrastructure Next.js, ce qui rend nos tests unitaires ultra-rapides, stables et faciles à déboguer. Cette approche clarifie la séparation entre validation client et gestion des réponses serveur et renforce la maintenabilité de la suite, à la différence des tests d’intégration qui visent la chaîne complète (routeur réel, serveur, base de données, etc.).
+Les tests unitaires couvrent en détail chaque facette métier : updateFormData est validé pour la mise à jour immuable et la préservation de tous les autres champs, la non‑mutation de l’objet d’origine et la gestion des valeurs vides, tandis que submitRegistration est éprouvé sur les paramètres fetch (méthode, headers, credentials), la validation des mots de passe, la gestion des réponses 400 (avec ou sans message JSON), la robustesse face aux erreurs de parsing et la redirection en cas de succès, jusqu’à la propagation des pannes réseau. En parallèle, nos tests d’intégration de la page d’inscription, avec useRouter().push entièrement mocké, vérifient l’affichage instantané des erreurs de mot de passe, empêchent la soumission en cas d’email invalide, confirment l’appel précis à fetch("http://localhost:6942/api/auth/register", …) et l’affichage du message d’erreur renvoyé par le serveur. Cette combinaison de tests unitaires ultra‑isolés et de tests d’intégration ciblés garantit une suite rapide, stable et facile à maintenir.
 
-https://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/frontend/app/register/page.test.tsx
+hhttps://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/frontend/app/register/page.test.tsx
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-![Screenshot 2025-04-24 012926](https://github.com/user-attachments/assets/f8d69071-8185-4a2e-bead-5c053cdafe85)
+![Screenshot 2025-05-14 161857](https://github.com/user-attachments/assets/0ecce76b-a7ef-4146-b166-7a4a06251dec)
 
 
