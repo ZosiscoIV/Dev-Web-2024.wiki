@@ -175,6 +175,18 @@ Le gérant pourra renseigner le nom du produit, sa quantité initiale et son sta
 * Enregistrer le produit dans la base de données
 
 ---
+### US-102b – Afficher le nouveau produit à l'utilisateur
+En tant que gérant, je veux que lorsque je crée un nouveau produit il s'affiche du coté de l'utilisateur.
+
+**Description :** 
+Un champ d'image dans le formulaire de création est disponible afin de pouvoir l'afficher à l'utilisateur.
+
+**Critères d’acceptation :** 
+* Un champ d'image est présent dans le formulaire de création
+
+**Priorité :** Moyenne
+
+---
 
 ### US-103 – Recevoir une alerte lorsque le stock atteint un seuil critique
 En tant que gérant, je veux être averti lorsque la quantité d’un produit est inférieure à 5 unités, afin de recommander ce produit avant qu’il soit épuisé.
@@ -241,6 +253,21 @@ Un champ permettra d’entrer la date de réapprovisionnement pour un produit ho
 **Critères d’acceptation :** 
 * Une date de réapprovisionnement peut être enregistrée via un bouton dédié
 * Une date de réapprovisionnement peut être modifiée via le bouton de modification
+
+**Priorité :** Moyenne
+
+
+---
+
+### US-107 – Login Admin 
+En tant que gérant, je veux pouvoir me logger à partir de la page principale et avoir accès à l'inventaire du stock
+
+**Description :** 
+Un bouton permettra d’entrer dans l'inventaire des produits
+
+**Critères d’acceptation :** 
+* Le login doit être en admin 
+* La page où se trouve la liste de tous les produits doit être accessible via le bouton de inventaire
 
 **Priorité :** Moyenne
 
