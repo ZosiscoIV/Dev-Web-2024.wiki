@@ -131,7 +131,7 @@ ASPECTS LEGAUX
 - **Contre-mesure :** Utilisation systématique du HTTPS via un certificat SSL valide (Let's Encrypt). Avec la redirection automatique HTTP => HTTPS
 - **Implémenté :** ✅
 
-### Cookies & sessions
+### Cookies & sessions ✅
 - **Contre-mesure :** Cookies marqués HttpOnly + Secure + SameSite=strict. + Stockage uniquement des tokens nécessaires, avec durée de vie limitée.
 - **Implémenté :**  NON
 - configuration 
