@@ -139,7 +139,12 @@ Les tests unitaires couvrent en détail chaque facette métier : updateFormDat
 hhttps://github.com/ZosiscoIV/Dev-Web-2024/blob/Thomas_US401_test_et_secu/frontend/app/register/page.test.tsx
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+Test d'unité sur des diffrenetes fonctions:
 
-![Screenshot 2025-05-14 161857](https://github.com/user-attachments/assets/0ecce76b-a7ef-4146-b166-7a4a06251dec)
+![Screenshot 2025-05-21 000806](https://github.com/user-attachments/assets/9f47bbb2-8eb3-454e-b0fb-1857bf925571)
+
+
+![Screenshot 2025-05-21 000720](https://github.com/user-attachments/assets/8287a588-b4a2-4616-910a-c728fabeb2f9)
+
 
 
