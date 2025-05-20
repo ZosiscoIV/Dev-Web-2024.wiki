@@ -18,6 +18,9 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+---
+Ann-Lore Schoonyans
+- https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/Presentation_US1%20Ann-Lore_Schoonyans.mp4?csf=1&web=1&e=lvkjQl
 
 ---
 Théo Cahuzac : 
