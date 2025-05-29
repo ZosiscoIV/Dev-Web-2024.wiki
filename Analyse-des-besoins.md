@@ -13,11 +13,7 @@
 <p>Les interactions avec Didier ont été régulières et constructives afin de bien comprendre ses besoins et attentes. Ses retours ont été intégrés à chaque étape du projet.</p>
 <h4>1.2.2 Compte-rendu de tous les contacts avec le client</h4>
 
-Date | Éléments discutés | Feedback du client
--- | -- | --
-  |   |  
-  |   |  
-  |   |  
+Didier semble convaincu par l'avancement du projet, c'est vraiment ce qu'il avait en tête, il est ravi.
 
 
 <h2>2. Description du Projet</h2>
@@ -32,7 +28,6 @@ Date | Éléments discutés | Feedback du client
 <li>Un système de panier et de favoris</li>
 <li>La possibilité de créer un compte client</li>
 <li>Une interface d’administration permettant à Didier et à son équipe de mettre à jour le stock et d’ajuster les produits affichés</li>
-<li>Un système de promotions sur les articles</li>
 <li>Un affichage des produits en stock ou en rupture</li>
 </ul>
 <p>À terme, un système de paiement en ligne pourra être intégré. Pour la livraison, Didier prévoit de s’organiser lui-même.</p>
@@ -64,7 +59,6 @@ Date | Éléments discutés | Feedback du client
 <ul>
 <li><strong>Simplicité et accessibilité</strong> : une interface claire pour que les clients puissent rapidement trouver leurs produits.</li>
 <li><strong>Navigation intuitive</strong> : un menu bien organisé et des catégories compréhensibles.</li>
-<li><strong>Adaptabilité mobile</strong> : le site doit être responsive pour s’adapter à tous les écrans (smartphones, tablettes, ordinateurs).</li>
 <li><strong>Design épuré et professionnel</strong> : une charte graphique simple et efficace pour refléter l’image du magasin.</li>
 <li><strong>Outils d’administration conviviaux</strong> : Didier et son équipe doivent pouvoir modifier le catalogue de produits sans difficulté.</li>
 </ul>
