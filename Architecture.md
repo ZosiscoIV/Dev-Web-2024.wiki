@@ -12,10 +12,11 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Le backend reprend les différentes routes de l'API et les requêtes à la DB
 
 ## 1.2 Diagramme de classes UML
 
+Qu'est ce qu'un diagramme de classes ?
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
