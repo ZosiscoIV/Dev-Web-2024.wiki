@@ -4,11 +4,11 @@
 
 Nom | Pseudo Github | Epic | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ------------------ | ---------- | -------------- 
-BONTEMS Antoine | ZosiscoIV | Gestion du panier | [Lien US] | [Lien US] 
+BONTEMS Antoine | ZosiscoIV | Gestion du panier | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/wiki/Epic-Us-Backlog#us-201--modifier-la-quantit%C3%A9-dun-produit-dans-le-panier) | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/blob/Dev/frontend/app/cart/cartClient.jsx) 
 SCHOONYANS Ann-Lore | Ann-Lore | Gestion du stock | [Lien US] | [Lien US] 
 GIRBOUX Thomas | TheReturnedABought | Contacter le Service Client | [Lien US] | [Lien US] 
 CAHUZAC Theo | Theo-Cahuzac/BarryVanAllen | Recherche de Produits | [Lien US] | [Lien US] 
-WU Jiale | Panda05782 | Touriste | [Lien US] | [Lien US] 
+WU Jiale | Panda05782 | Touriste | [[Touriste]](https://images.ctfassets.net/rc3dlxapnu6k/7pgX8JELTE8Ia5uwmetCCl/cbd894269d7120fe6c484a00d407d014/%C3%89tats-Unis_Hawaii_Poipu_Beach.jpg?w=1400&q=60&fm=webp) | [[Touriste]](https://images.ctfassets.net/rc3dlxapnu6k/7pgX8JELTE8Ia5uwmetCCl/cbd894269d7120fe6c484a00d407d014/%C3%89tats-Unis_Hawaii_Poipu_Beach.jpg?w=1400&q=60&fm=webp)
 
 
 ## Description du projet
@@ -32,8 +32,8 @@ Example de ce que on veut faire:
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/ZosiscoIV/projects/1)
+* [Gestionnaire de temps](https://github.com/users/ZosiscoIV/projects/1)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
