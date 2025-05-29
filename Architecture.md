@@ -109,15 +109,17 @@ Cette conception assure une gestion efficace des produits, clients et commandes 
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
+![IMG_0052](https://github.com/user-attachments/assets/f58afac9-5c50-40e5-9867-bae972937cb4)
+
+
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
 
 # 3. Frontend
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+Le code dans le frontend est une structure basique React avec des dossiers pour les différentes pages
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
+![image](https://github.com/user-attachments/assets/c57b338e-cfb0-4fc8-a8b0-b670680c9eb2)
