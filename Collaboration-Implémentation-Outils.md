@@ -69,7 +69,6 @@ On communique principalement via Discord et on partage tous les fichiers et le c
 
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
 Les outils de développement utilisés sont :
 
 * VS Code pour l'édition du code
@@ -79,6 +78,8 @@ Les outils de développement utilisés sont :
 * Git/GitHub pour gérer les versions du code avec un workflow basé sur les branches (dev, feature, etc.).
 
 * VPS pour l'hébergement du site web
+
+* Jest et Cypress pour les tests
 
 ## 3.5 Autres outils
 
