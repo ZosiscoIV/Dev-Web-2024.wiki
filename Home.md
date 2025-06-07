@@ -21,9 +21,9 @@ Example de ce que on veut faire:
 
 ## Technologies choisies
 
-* Backend : Node.js, mysql
+* Backend : Node.js, MySQL
 * Frontend : React
-* ... 
+* Test : Jest, Cypress
 
 ## Site du projet
 
@@ -37,5 +37,4 @@ Example de ce que on veut faire:
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
 
