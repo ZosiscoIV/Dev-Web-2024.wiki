@@ -5,9 +5,9 @@
 Nom | Pseudo Github | Epic | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ------------------ | ---------- | -------------- 
 BONTEMS Antoine | ZosiscoIV | Gestion du panier | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/wiki/Epic-Us-Backlog#us-201--modifier-la-quantit%C3%A9-dun-produit-dans-le-panier) | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/blob/Dev/frontend/app/cart/cartClient.jsx) 
-SCHOONYANS Ann-Lore | Ann-Lore | Gestion du stock | [Lien US] | [Lien US] 
-GIRBOUX Thomas | TheReturnedABought | Contacter le Service Client | [Lien US] | [Lien US] 
-CAHUZAC Theo | Theo-Cahuzac/BarryVanAllen | Recherche de Produits | [Lien US] | [Lien US] 
+SCHOONYANS Ann-Lore | Ann-Lore | Gestion du stock | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/wiki/Epic-Us-Backlog#us-101--lister-les-produits-en-stock) | [Lien US] 
+GIRBOUX Thomas | TheReturnedABought | Contacter le Service Client | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/wiki/Epic-Us-Backlog#us-401--cr%C3%A9ation-dun-compte) | [Lien US] 
+CAHUZAC Theo | Theo-Cahuzac/BarryVanAllen | Recherche de Produits | [[Lien US]](https://github.com/ZosiscoIV/Dev-Web-2024/wiki/Epic-Us-Backlog#us-301--rechercher-un-produits-par-son-nom-dans-le-but-de-gagner-du-temps) | [Lien US] 
 WU Jiale | Panda05782 | Touriste | [[Touriste]](https://images.ctfassets.net/rc3dlxapnu6k/7pgX8JELTE8Ia5uwmetCCl/cbd894269d7120fe6c484a00d407d014/%C3%89tats-Unis_Hawaii_Poipu_Beach.jpg?w=1400&q=60&fm=webp) | [[Touriste]](https://images.ctfassets.net/rc3dlxapnu6k/7pgX8JELTE8Ia5uwmetCCl/cbd894269d7120fe6c484a00d407d014/%C3%89tats-Unis_Hawaii_Poipu_Beach.jpg?w=1400&q=60&fm=webp)
 
 
