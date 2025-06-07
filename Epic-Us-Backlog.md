@@ -320,15 +320,24 @@ Le montant total du panier doit être recalculé dynamiquement en fonction des a
 
 ---
 
-### US-204 : ajouter un produit au panier
-En tant que client, je souhaite pouvoir ajouter au produit au panier dans le but de l'acheter.
+### US-204 - Ajouter un produit au panier
+En tant que client, je souhaite ajouter un produit à mon panier afin de préparer mon achat.
+<br>Valeur pour le client : Simplification de la gestion de ses achats.
 <br>Description :
-* un bouton sur le produit qui l'ajoutera au panier, l'utilisateur n'est pas obligé d'avoir un compte pour ajouter au panier mais doit s'en créer un si il veut commander.
-- **Critères d’acceptation :**  
-  - L'affichage d'un bouton avec un symbole de panier "Ajouter au panier" permettant l'ajout au panier (un utilisateur sans compte doit en être aussi capable)
-  - Une notification qui indique que le produit a bien été ajouté au panier
-  - une petite fenêtre qui demande la quantité à ajouter au panier
-- **Priorité :** Haute
+* Lorsqu’un produit est affiché, inclure un bouton "Ajouter au panier".
+* Mettre à jour dynamiquement la quantité du produit dans le panier.
+<br>
+
+Critères d’acceptation :
+* Cliquer sur le bouton "Ajouter au panier" augmente la quantité dans le panier.
+* Si le produit n’est pas encore dans le panier, il est ajouté avec une quantité de 1.
+* Une alerte s’affiche si la quantité en stock n’est pas suffisante.
+<br>
+
+Tâches techniques :
+* Créer une API pour gérer les ajouts au panier.
+* Mettre à jour dynamiquement l’interface utilisateur du panier.
+* Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
 
 ---
 
@@ -517,28 +526,9 @@ En tant que client j'aimerais pouvoir voir les informations complémentaire d'un
 ### Tâches techniques  
 - **API** `POST /logout`  
 - UI : bouton & feedback (toast, spinner)  
-- Tests de bout-en‑bout  
+- Tests de bout-en‑bout
 
----
 
-### US-?0? - Gestion du panier
-En tant que client, je souhaite ajouter un produit à mon panier afin de préparer mon achat.
-<br>Valeur pour le client : Simplification de la gestion de ses achats.
-<br>Description :
-* Lorsqu’un produit est affiché, inclure un bouton "Ajouter au panier".
-* Mettre à jour dynamiquement la quantité du produit dans le panier.
-<br>
-
-Critères d’acceptation :
-* Cliquer sur le bouton "Ajouter au panier" augmente la quantité dans le panier.
-* Si le produit n’est pas encore dans le panier, il est ajouté avec une quantité de 1.
-* Une alerte s’affiche si la quantité en stock n’est pas suffisante.
-<br>
-
-Tâches techniques :
-* Créer une API pour gérer les ajouts au panier.
-* Mettre à jour dynamiquement l’interface utilisateur du panier.
-* Gérer les erreurs côté serveur pour vérifier les quantités disponibles.
 
 
 
