@@ -9,6 +9,8 @@ _[Y a-t-il des bugs résiduelles ou une dette technique ? Description des évent
 
 _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
 
+ - Il y en a eu car on partait vraiment à l'aveugle et plus on avançait, plus on se rendait compte que certaines choses devaient être adaptées pour être plus claires et plus propres et mieux fonctionné dans le cadre de notre projet, et il faudrait certainement encore changer des choses, c'est principalement ce qui correspond à notre "dette technique" dans ce projet.
+
 # 2. Points forts du projet
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
@@ -37,18 +39,18 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
+| Type de tâche | Antoine | Ann-Lore | Théo | Thomas |
 |---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
+| Formation     |      37h   |            |            |            |
+| Analyse US    |       6h   |            |            |            |
+| Réunion       |       3h   |            |            |            |
+| Backend       |      26h   |            |            |            |
+| Backend DB    |      10h   |            |            |            |
+| Backend API   |      16h   | ...        |            |            |
+| Frontend      |      22h   |            |            |            |
+| Rédaction wiki|       5h   |            |            |            |
 | ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| **Total**     |   **111h** |**xxxh**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
