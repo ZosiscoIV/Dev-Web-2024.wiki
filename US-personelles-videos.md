@@ -19,13 +19,20 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 ---
-Ann-Lore Schoonyans
+Ann-Lore Schoonyans : 
+
 - https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/Presentation_US1%20Ann-Lore_Schoonyans.mp4?csf=1&web=1&e=lvkjQl
+
+---
+Antoine Bontems :
+
+- https://ephec.sharepoint.com/sites/DevIII-Etudiants2025-J07/_layouts/15/stream.aspx?id=%2Fsites%2FDevIII%2DEtudiants2025%2DJ07%2FDocuments%20partages%2FJ07%20%2D%20Site%20de%20magasin%2FPr%C3%A9sentation%5FUS%5Fperso%5FAntoine%5FBontems%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7b3889d0%2Dece6%2D4065%2Da165%2D61efc5b05ffa
 
 ---
 Théo Cahuzac : 
 
 - https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/Pr%C3%A9sentation%20US%20perso%20Th%C3%A9o_cahuzac.webm?csf=1&web=1&e=d1TGXg
+
 ---
 Thomas Girboux :
-[- https://ephec.sharepoint.com/sites/fs/Documents%20partages/General/Recordings/Meeting%20in%20_General_-20250416_235344-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view](https://ephec.sharepoint.com/:v:/s/fs/EaS9gfeEkm5JqPm1FpRqhEwB0CGevKXjuIvKanioPhrMSA?e=WT7H3o)
+- [https://ephec.sharepoint.com/sites/fs/Documents%20partages/General/Recordings/Meeting%20in%20_General_-20250416_235344-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view](https://ephec.sharepoint.com/:v:/s/fs/EaS9gfeEkm5JqPm1FpRqhEwB0CGevKXjuIvKanioPhrMSA?e=WT7H3o)
