@@ -33,5 +33,6 @@ final, ou à un intermédiaire en chemin)
 
 
 ## 3. Outils utilisés pour développer et tester l'API 
-On a utilisé un container Docker pour la base de donnée et on accède à distance avec MySQL Workbench pour vérifier les manipulations.
-Node.js et express pour faire les requêtes vers la base de données
+On utilise swagger pour vérifier le bon fonctionnement des routes.
+On a également utilisé un container Docker pour la base de donnée et on accède à distance avec MySQL Workbench pour vérifier les manipulations.
+On utilise Node.js et express pour faire les requêtes vers la base de données.
