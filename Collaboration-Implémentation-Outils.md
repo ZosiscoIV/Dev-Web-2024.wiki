@@ -76,7 +76,7 @@ Les outils de développement utilisés sont :
 
 * Docker pour la gestion des conteneurs et le déploiement local.
 
-* Git pour gérer les versions du code avec un workflow basé sur les branches (dev, feature, etc.).
+* Git/GitHub pour gérer les versions du code avec un workflow basé sur les branches (dev, feature, etc.).
 
 * VPS pour l'hébergement du site web
 
