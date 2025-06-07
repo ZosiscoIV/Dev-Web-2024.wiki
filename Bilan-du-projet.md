@@ -58,3 +58,19 @@ _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comm
 # Bilans individuels
 
 _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
+
+Bontems Antoine : 
+
+  - Formulaire rendu ✔️ 
+
+Schoonyans Ann-Lore : 
+
+  - Formulaire rendu ✔️ 
+
+Cahuzac Théo : 
+
+  - Formulaire rendu ✔️ 
+
+Girboux Thomas : 
+
+  - Formulaire rendu ✔️ 
