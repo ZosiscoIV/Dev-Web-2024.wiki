@@ -12,7 +12,14 @@
 
 ## 1.1 Organisation du code
 
-Le backend reprend les différentes routes de l'API et les requêtes à la DB
+```
+/
+├── DockerMysql/             # Configuration et scripts Docker + MySQL
+└── backend/                 # Code serveur (Node.js, Express, etc.)
+    ├── src/                 # Contrôleurs, routes, services
+    ├── middlewares/         # Middleware d'authentification, logging …
+    └── server.js            # Point d’entrée de l’application
+```
 
 ## 1.2 Diagramme de classes UML
 
@@ -119,7 +126,18 @@ Cette conception assure une gestion efficace des produits, clients et commandes 
 
 ## 3.1 Organisation du code
 
-Le code dans le frontend est une structure basique React avec des dossiers pour les différentes pages
+```
+/
+└── frontend/               # Application cliente (React, Vue, ou autre)
+    ├── public/             # Fichiers statiques (index.html, images)
+    ├── src/
+    │   ├── assets/         # Styles, images
+    │   ├── components/     # Composants UI réutilisables
+    │   ├── views/          # Pages ou vues (Home, Login, Dashboard…)
+    │   ├── services/       # Appels API vers le backend
+    │   └── App.js          # Point d’entrée React/Vue
+    └── package.json        # Dépendances et scripts frontend
+```
 
 ## 3.2 Apparence
 
