@@ -4,6 +4,9 @@
 + Comment enregistrez-vous les données ? A la main ? Avec l'application ? Avec le projet d'électronique ?
 + Comment récupérez-vous les données 
 ```
+
+Nous n'utilisons pas Firebase dans le cadre du cours de DevIII car notre projet d'électronique n'est pas lié à ce projet.
+
 ## 1. Les données dans Firebase
 
 ## 2. Enregistrement de données
