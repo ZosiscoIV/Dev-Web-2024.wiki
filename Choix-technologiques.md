@@ -65,4 +65,4 @@
 - **Paiement** : **Stripe** ou **PayPal** pour la gestion des transactions.
 - **Stockage des images** : **Cloudinary** ou **AWS S3** pour héberger les images produits.
 - **Gestion des états** : **Redux Toolkit** ou **React Query** pour optimiser les appels API et la gestion des paniers clients.
-
+- **Tests** : **JEST** et **Cypress** pour les tests unitaires, d'intégration et e2e
