@@ -151,7 +151,7 @@ Tâches techniques :
 
 ### Epilogue
 
-Apres discussion avec Noel on n'utilisera pas un cooki securisé mais un bheader.
+-Apres discussion avec Noel on n'utilisera pas un cooki securisé mais un bheader pour l'authetication.
 ---
 
 
