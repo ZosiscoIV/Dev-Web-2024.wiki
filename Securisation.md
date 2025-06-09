@@ -151,6 +151,16 @@ ASPECTS LEGAUX
 - **Implémenté :** ✅
 - Configuration : 
 
+### Validation des données du produit 
+- **Contre-mesure :** Double validation des données :
+    - **Frontend :** utilisation de React Hook Form pour la gestion et validation des formulaires (ex : champ "min=0", "required") pour empêcher des valeurs invalides ou vides.
+    - **Backend :** utilisation d’un validateur spécifique (`Product Validator`) pour s’assurer que les données reçues respectent les contraintes attendues, même si une tentative de contournement du frontend était faite.
+- **Implémenté :** ✅
+
+### Gestion des droits d'accès
+- **Contre-mesure :** Mise en place d'un contrôle des rôles. Seul un utilisateur avec le rôle "admin" peut accéder à l'inventaire, créer un produit, modifier un produit ou rendre un produit indisponible.
+- **Implémenté :** ✅
+- Configuration : Vérification du rôle de l'utilisateur (JWT + vérification côté backend) avant autorisation des routes protégées.
 
 ## 1.4 Suivi de la sécurisation
 
@@ -174,6 +184,8 @@ ASPECTS LEGAUX
 - DOMPurify pour contrer les XSS ✅
 - Utilisation de requêtes paramétrées pour prévenir les injections SQL ✅
 - Cookies protégés avec les flags HttpOnly, Secure, SameSite ✅
+- Double validation des formulaires dans l'inventaire : React Hook Form côté frontend + Product Validator côté backend ✅
+- Contrôle d'accès basé sur les rôles : Seuls les administrateurs peuvent modifier, créer ou rendre des produits indisponibles ✅
 
 ### Base de données :
 - Utilisateur DB avec droits limités (pas de root) ✅
@@ -212,6 +224,8 @@ En cas de faille de sécurité grave, la responsabilité légale peut être enga
 ### Points positifs :
 - La base est solide (JWT, HTTPS, DB protégée, fichiers sensibles isolés).
 - Les attaques les plus courantes sont traitées (XSS, SQLi).
+- Contrôle d'accès en place pour protéger les routes sensibles liées à l'inventaire.
+- Double vérification des données du produit pour renforcer la sécurité des entrées.
 
 ### Limites actuelles :
 - Certaines fonctionnalités sont encore en cours (authentification, nettoyage systématique).
