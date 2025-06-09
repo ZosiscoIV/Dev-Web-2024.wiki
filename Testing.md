@@ -83,11 +83,21 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 ## 4.1 Etudiant 1 /Ann-Lore Schoonyans
 
 Bilan personnel : 
-Des tests unitaires ont été mis en place pour US1-Lister les produits en stock. Ces tests vérifient des fonctions pour mettre le statut du produit ainsi que sa date de livraison. Il y a 12 tests unitaires qui ont été développés dans le fichier frontend/app/inventaire/models. Les tests d'intégrations (7 tests) appellent des fonctions (jest.Mock) et vérifient si cela donne le résultat attendu. Il y a aussi des tests vérifiant sur la page web si les éléments apparaissent correctement (6 tests). Il y a un test End to End qui teste le comportement d'un ajout de produit fait avec Cypress. A partir du coverage, on peut voir qu'il y a encore des améliorations à faire ainsi que de créer plus de tests pour mieux couvrir le code.
+Des tests unitaires ont été mis en place pour US1-Lister les produits en stock. Ces tests vérifient des fonctions pour mettre le statut du produit ainsi que sa date de livraison. Il y a 12 tests unitaires qui ont été développés dans le fichier frontend/app/inventaire/models. Les tests d'intégrations (7 tests) appellent des fonctions (jest.Mock) et vérifient si cela donne le résultat attendu. Il y a aussi des tests vérifiant sur la page web si les éléments apparaissent correctement (6 tests). Il y a un test End to End qui teste le comportement d'un ajout de produit fait avec Cypress. A partir du coverage, on peut voir qu'il y a encore des améliorations à faire ainsi que de créer plus de tests pour mieux couvrir le code. Pour le fichier ProductService, celui-ci n'est pas du tout couvert car ses fonctions servent uniquement à récupérer des données via des appels API et ne contiennent pas de logique métier.
 
 ![image](https://github.com/user-attachments/assets/caa78467-2983-4c5a-96fe-97fea1ea565a)
 
-Les fichiers sont dans frontend/app/inventaire/components, hooks et frontend/cypress/e2e.
+Les fichiers sont dans : 
+
+[Tests unitaires](https://github.com/ZosiscoIV/Dev-Web-2024/blob/main/frontend/app/inventaire/models/Product.test.tsx)
+
+[Tests d'intégration](https://github.com/ZosiscoIV/Dev-Web-2024/blob/main/frontend/app/inventaire/hooks/useProducts.test.tsx)
+
+[Test End to End](https://github.com/ZosiscoIV/Dev-Web-2024/blob/main/frontend/cypress/e2e/addProduct.cy.ts)
+
+[Tests d'interface : filtre](https://github.com/ZosiscoIV/Dev-Web-2024/blob/main/frontend/app/inventaire/components/Filters.test.tsx)
+
+[Tests d'interface : liste produit](https://github.com/ZosiscoIV/Dev-Web-2024/blob/main/frontend/app/inventaire/components/ProductTable.test.tsx)
 
 ## 4.2 Etudiant 2 /Théo Cahuzac
 Bilan personnel :  
