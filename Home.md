@@ -13,9 +13,11 @@ WU Jiale | Panda05782 | Touriste | [[Touriste]](https://images.ctfassets.net/rc3
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Notre client Didier souhaite informatiser la gestion de son magasin alimentaire afin d’attirer une nouvelle clientèle et de moderniser son activité. 
+Il veut mettre en place une plateforme de vente en ligne pour permettre à ses clients d’acheter plus facilement ses produits, tout en simplifiant la gestion de son stock. 
 
-Example de ce que on veut faire:
+
+Exemple de ce que on veut faire:
 
 ![Capture](https://github.com/user-attachments/assets/5302eda2-d14d-4794-a721-5f111e4d21f5)
 
