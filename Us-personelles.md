@@ -149,7 +149,8 @@ Tâches techniques :
 - Tests unitaires & d’intégration  
 
 
-###Epilogue
+### Epilogue
+
 Apres discussion avec Noel on n'utilisera pas un cooki securisé mais un bheader.
 ---
 
