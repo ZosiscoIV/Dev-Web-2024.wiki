@@ -148,6 +148,9 @@ Tâches techniques :
 - Génération & configuration du JWT  
 - Tests unitaires & d’intégration  
 
+
+###Epilogue
+Apres discussion avec Noel on n'utilisera pas un cooki securisé mais un bheader.
 ---
 
 
