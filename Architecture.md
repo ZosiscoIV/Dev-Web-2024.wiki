@@ -117,7 +117,9 @@ Cette conception assure une gestion efficace des produits, clients et commandes 
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
-![IMG_0052](https://github.com/user-attachments/assets/f58afac9-5c50-40e5-9867-bae972937cb4)
+![yg2rq1sa](https://github.com/user-attachments/assets/4455d41b-277d-4903-8d32-3fe626e3ccf8)
+
+Notre application fonctionne de manière relativement simple. Lorsqu’un client envoie une requête au serveur (notre VPS) sur le port 443 (HTTPS), celle-ci est d’abord reçue par le reverse proxy. Ce dernier analyse la requête et la redirige soit vers le frontend, soit vers le backend, en fonction de son type ou de l’URL. Une fois la réponse générée par le service concerné (frontend ou backend), celle-ci est renvoyée au reverse proxy, qui la transmet ensuite au client.
 
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
