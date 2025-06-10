@@ -5,14 +5,7 @@
 + Comment récupérez-vous les données 
 ```
 
-Nous n'utilisons pas Firebase dans le cadre du cours de DevIII car notre projet d'électronique n'est pas lié à ce projet.
 
-## 1. Les données dans Firebase
 
-## 2. Enregistrement de données
 
-## 3. Récupération de données
-
-## 4. Infos utiles pour comprendre le travail effectué et l'utilisation de Firebase au sein de votre projet
-
-Info utile --> (on l'utilise pas :D)
+Nous n'utilisons pas Firebase dans le cadre du cours de DevIII car notre projet d'électronique n'y est pas lié.
