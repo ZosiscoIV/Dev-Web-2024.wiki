@@ -43,7 +43,7 @@ Idéalement, notre installation ressemblera à ça :
 
 --- 
 
-![IMG_0052](https://github.com/user-attachments/assets/f58afac9-5c50-40e5-9867-bae972937cb4)
+![yg2rq1sa](https://github.com/user-attachments/assets/4455d41b-277d-4903-8d32-3fe626e3ccf8)
 
 
 
