@@ -14,12 +14,13 @@ WU Jiale | Panda05782 | Touriste | [[Touriste]](https://images.ctfassets.net/rc3
 ## Description du projet
 
 Notre client Didier souhaite informatiser la gestion de son magasin alimentaire afin d’attirer une nouvelle clientèle et de moderniser son activité. 
-Il veut mettre en place une plateforme de vente en ligne pour permettre à ses clients d’acheter plus facilement ses produits, tout en simplifiant la gestion de son stock. 
+Il veut mettre en place une plateforme de vente en ligne pour permettre à ses clients d’acheter plus facilement ses produits, tout en simplifiant la gestion de son stock via une interface d'administration. 
 
 
 Exemple de ce que on veut faire:
 
 ![Capture](https://github.com/user-attachments/assets/5302eda2-d14d-4794-a721-5f111e4d21f5)
+
 
 ## Technologies choisies
 
