@@ -23,9 +23,7 @@
 
 ## 1.2 Diagramme de classes UML
 
-Qu'est ce qu'un diagramme de classes ?
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+![image](https://github.com/user-attachments/assets/2a843d8a-a726-4fdc-973f-62c77753e8d4)
 
 
 # 2. Schémas, diagrammes et infos
