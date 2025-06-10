@@ -31,9 +31,25 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Bilan de l'organisation du groupe
 
+L’organisation du groupe s’est articulée autour d’une répartition des tâches et d’une collaboration régulière. Chaque membre s’est vu attribuer un EPIC spécifique qui lui a donc permis de s'exercer sur un peu tout (front-end, back-end, API, etc.), ce qui a permis de découvrir la matière sous différents aspect mais en causant certains délais supplémentaire malgré le temps limité.
+Les échanges se sont principalement faits via discord ou bien en présentiel.
+Des difficultés liées à la coordination (retards, dépendances entre tâches) ont été surmontées grâce à une bonne communication au moments importants.
+
 ## Bilan de l'utilisation de Git
 
+Git a été utilisé comme outil central de gestion du code source. Le dépôt GitHub a permis de centraliser le code et la workflow prévu à été suivi.
+Les branches features ont bien été crées, bien qu'elles aient parfois divergé plus fort qu'attendu mais les conflits ont su être résolu par l'équipe. Nous avons réalisé des commits fréquents et détaillés et nous avons utilisé des pulls request (presque) à chaque fois qu'il fallait ramener une branche feature sur la branche Dev.
+Certaines erreurs ont été faites au début mais nous avons vite dû comprendre comment utiliser Git correctement pour avancer efficacement.
+
+
+
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Un gestionnaire de tâches (comme GitHub Projects, Trello ou Notion) a été utilisé pour organiser les différentes étapes du projet. Cela a permis d’avoir une vue d’ensemble du travail à réaliser, de suivre l’avancement des tâches de chacun et de prioriser les parties les plus urgentes.
+
+Des colonnes types « À faire », « En cours », « Terminé » ont permis une gestion visuelle claire. Cela a aussi servi à assigner les tâches et à estimer les charges.
+
+L’outil a bien rempli son rôle, même si parfois la mise à jour n’était pas systématique. Un petit effort de rigueur aurait pu encore améliorer la fluidité du suivi.
 
 ## Temps consacré au projet 
 
