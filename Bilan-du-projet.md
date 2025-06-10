@@ -39,18 +39,18 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Antoine | Ann-Lore | Théo | Thomas |
+| Type de tâche | Antoine    | Ann-Lore   | Théo       | Thomas     |
 |---------------|------------|------------|------------|------------|
-| Formation     |      37h   |            |      30h   |            |
-| Analyse US    |       6h   |            |       7h   |            |
-| Réunion       |       3h   |            |       5h   |            |
-| Backend       |      26h   |            |      20h   |            |
-| Backend DB    |      10h   |            |       3h   |            |
-| Backend API   |      16h   | ...        |      10h   |            |
-| Frontend      |      22h   |            |      10h   |            |
-| Rédaction wiki|       5h   |            |      11h   |            |
+| Formation     |      37h   |     30h    |      30h   |            |
+| Analyse US    |       6h   |     10h    |       7h   |            |
+| Réunion       |       3h   |     5h     |       5h   |            |
+| Backend       |      26h   |     20h    |      20h   |            |
+| Backend DB    |      10h   |     15h    |       3h   |            |
+| Backend API   |      16h   |     10h    |      10h   |            |
+| Frontend      |      22h   |     20h    |      10h   |            |
+| Rédaction wiki|       5h   |     10h    |      11h   |            |
 | ...           |            |            |            |            |
-| **Total**     |   **111h** |**xxxh**    |     101h   |            |
+| **Total**     |   **111h** |     120h   |     101h   |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
