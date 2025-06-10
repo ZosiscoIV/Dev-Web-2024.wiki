@@ -37,7 +37,7 @@ Exemple de ce que on veut faire:
 
 * [Gestionnaire de tâches](https://github.com/users/ZosiscoIV/projects/1)
 * [Gestionnaire de temps](https://github.com/users/ZosiscoIV/projects/1)
-* [Fichier de suivi](https://url_to_fill)
+* [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/2T-Web-2024_Suivi-coaching.xlsx?d=w4851f040588c4b65b3fb43cbb6f10828&csf=1&web=1&e=Pg7Tzj)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
