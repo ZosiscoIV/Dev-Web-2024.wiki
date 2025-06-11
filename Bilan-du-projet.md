@@ -1,6 +1,5 @@
 # 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
-
+[Vidéo présentation](https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-J07/Documents%20partages/J07%20-%20Site%20de%20magasin/vid%C3%A9o%20pr%C3%A9sentation.mp4?csf=1&web=1&e=IpYBtG)
 # 1. Bilan de la web app réalisée
 
 _[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
