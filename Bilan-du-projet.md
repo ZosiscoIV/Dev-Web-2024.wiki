@@ -57,16 +57,16 @@ L’outil a bien rempli son rôle, même si parfois la mise à jour n’était p
 
 | Type de tâche | Antoine    | Ann-Lore   | Théo       | Thomas     |
 |---------------|------------|------------|------------|------------|
-| Formation     |      37h   |     30h    |      30h   |            |
-| Analyse US    |       6h   |     10h    |       7h   |            |
-| Réunion       |       3h   |     5h     |       5h   |            |
-| Backend       |      26h   |     20h    |      20h   |            |
-| Backend DB    |      10h   |     15h    |       3h   |            |
-| Backend API   |      16h   |     10h    |      10h   |            |
-| Frontend      |      22h   |     20h    |      10h   |            |
-| Rédaction wiki|       5h   |     10h    |      11h   |            |
+| Formation     |      37h   |     30h    |      30h   |      35h   |
+| Analyse US    |       6h   |     10h    |       7h   |       8h   |
+| Réunion       |       3h   |     5h     |       5h   |       5h   |
+| Backend       |      26h   |     20h    |      20h   |      21h   |
+| Backend DB    |      10h   |     15h    |       3h   |       4h   |
+| Backend API   |      16h   |     10h    |      10h   |      12h   | 
+| Frontend      |      22h   |     20h    |      10h   |       8h   | 
+| Rédaction wiki|       5h   |     10h    |      11h   |      11h   |  
 | ...           |            |            |            |            |
-| **Total**     |   **111h** |     120h   |     101h   |            |
+| **Total**     |   **111h** |     120h   |     101h   |     104h   |  
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
