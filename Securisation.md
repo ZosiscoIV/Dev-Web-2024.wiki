@@ -22,7 +22,8 @@ ASPECTS LEGAUX
 
 # 1. Analyse de la sécurité
 
-**Site :** https://www.l2-9.ephec-ti.be/
+**Site :** https://epicerie-didier.linadu.live/
+
 
 ## 1.1 Biens à protéger
 
