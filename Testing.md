@@ -76,7 +76,7 @@ Les tests unitaires ont été principalement utilisés pour vérifier le bon fon
 
 # 3. Rapport de test et interprétation
 
-
+Après exécution de l’ensemble des tests (unitaires, intégration, API et end-to-end), nous avons pu obtenir des résultats significatifs en termes de robustesse et de couverture du code.
 
 # 4. Tests individuels (a priori pour US personnelles)
 
