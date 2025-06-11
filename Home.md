@@ -30,7 +30,7 @@ Exemple de ce que on veut faire:
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://epicerie-didier.linadu.live/)
 
 
 ## Liens vers les outils
