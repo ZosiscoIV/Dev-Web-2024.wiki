@@ -12,7 +12,7 @@
 ## 1. Choix du serveur d'hébergement
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-IP du site : http://54.36.181.253/
+IP du site : https://epicerie-didier.linadu.live/
 
 **Voir dia P6.1 du cours (page 8)**
 
