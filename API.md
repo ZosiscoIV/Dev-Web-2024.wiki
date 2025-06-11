@@ -32,6 +32,8 @@ final, ou à un intermédiaire en chemin)
 ![image](https://github.com/user-attachments/assets/d11b2234-b01b-4403-8c94-c0c2eb83a318)
 
 
+[Lien documentation API](https://epicerie-didier.linadu.live/api-docs/)
+
 ## 3. Outils utilisés pour développer et tester l'API 
 On utilise swagger pour vérifier le bon fonctionnement des routes.
 On a également utilisé un container Docker pour la base de donnée et on accède à distance avec MySQL Workbench pour vérifier les manipulations.
